@@ -1056,3 +1056,59 @@ footer {
         padding: 10px 20px;
     }
 }
+
+/* DSG Gold Standard identity — December 2026 */
+:root{--navy:#0C294B;--gold:#F5C329;--dark:#081D35;--accent:#0C294B;--gray:#3B526A;--light-gray:#F2F5F8}
+nav{background:var(--gold);border-bottom:3px solid var(--navy);backdrop-filter:none}
+nav .nav-container{gap:18px;padding:10px 22px;max-width:1440px}
+nav img.logo{content:url('/dsg-gold-standard.svg');width:190px;height:auto;display:block}
+nav .nav-links{align-items:center;gap:clamp(10px,1.35vw,22px)}
+nav .nav-links a{font-weight:700;color:var(--navy);font-size:14px}
+nav .nav-links a:hover{color:var(--navy);text-decoration:underline;text-underline-offset:4px}
+nav .dropdown-menu a[style*="var(--gold)"]{color:var(--navy)!important}
+nav .cta-btn{background:var(--navy);color:#fff;box-shadow:none;white-space:nowrap;padding:12px 17px}
+nav .cta-btn:hover{background:#174675;color:#fff}
+nav .mobile-menu-btn span{background:var(--navy)}
+nav .nav-links.active{align-items:stretch;gap:0}
+nav .nav-links.active a{font-size:16px}
+footer{background:var(--navy);border-top:5px solid var(--gold)}
+footer img.footer-logo{content:url('/dsg-gold-standard-reverse.svg');width:min(100%,260px);height:auto;display:block}
+.btn-hero-primary,.btn-cta-primary,.btn-primary-large{box-shadow:none}
+.btn-hero-primary:hover,.btn-cta-primary:hover{background:#e9b51d}
+.review-stars{color:#9A6700}
+.hero .hero-content h1{line-height:1.05}
+.gold-standard-home .hero{background:var(--gold);color:var(--navy);padding:64px max(28px,calc((100vw - 1320px) / 2));text-align:left;isolation:isolate;border-bottom:6px solid var(--navy)}
+.gold-standard-home .hero::before{content:'';position:absolute;left:60%;right:0;top:0;bottom:0;background:url('hero-house-washing.jpg') center/cover no-repeat;z-index:-1}
+.gold-standard-home .hero-content{max-width:720px;width:57%;margin:0;position:relative;z-index:1}
+.gold-standard-home .hero h1{font-size:clamp(39px,4.2vw,65px);letter-spacing:-.045em;font-weight:900;line-height:1.01;margin:0 0 20px}
+.gold-standard-home .hero-subtitle{color:var(--navy);font-size:clamp(16px,1.5vw,20px);opacity:1;margin-bottom:26px}
+.gold-standard-home .hero-buttons{justify-content:flex-start;gap:10px;margin-bottom:20px}
+.gold-standard-home .btn-hero-primary{background:var(--navy);color:#fff;padding:15px 22px;box-shadow:none}
+.gold-standard-home .btn-hero-primary:hover{background:#174675}
+.gold-standard-home .btn-hero-secondary{border-color:var(--navy);color:var(--navy);padding:13px 18px;font-size:16px}
+.gold-standard-home .btn-hero-secondary:hover{background:#fff;color:var(--navy)}
+.gold-standard-home .hero-quick-form{background:var(--navy);border:0;box-shadow:none;margin:22px 0;border-radius:10px;padding:18px 18px 14px;max-width:660px}
+.gold-standard-home .hero-form-label{color:var(--gold);text-align:left}
+.gold-standard-home .hero-form-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.gold-standard-home #hqfSubmit{grid-column:1/-1;background:var(--gold);color:var(--navy)}
+.gold-standard-home .hero-form-fine{color:rgba(255,255,255,.82)}
+.gold-standard-home .hero-form-row input::placeholder{color:rgba(255,255,255,.85)}
+.gold-standard-home .hero-form-row select{color:rgba(255,255,255,.9)}
+.gold-standard-home .trust-row{justify-content:flex-start;gap:8px}
+.gold-standard-home .trust-item{color:var(--navy);background:rgba(12,41,75,.08);border:1px solid rgba(12,41,75,.23);backdrop-filter:none;font-size:12px;padding:7px 11px;border-radius:5px}
+.gold-standard-commercial .hero{background:var(--navy);border-bottom:6px solid var(--gold)}
+.gold-standard-commercial .hero::before{display:none}
+.gold-standard-commercial .hero h1{color:var(--gold);max-width:900px;margin-left:auto;margin-right:auto}
+.gold-standard-commercial .hero-subtitle{max-width:780px;margin-left:auto;margin-right:auto}
+.gold-standard-commercial .btn-hero-primary{background:var(--gold);color:var(--navy)}
+.gold-standard-paths{padding:26px 20px;background:var(--navy);color:white}
+.gold-standard-paths-inner{max-width:1300px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.gold-standard-path{display:flex;align-items:center;justify-content:space-between;gap:18px;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.32);border-radius:8px;padding:18px 22px}
+.gold-standard-path strong{display:block;color:var(--gold);font-size:18px}
+.gold-standard-path span{display:block;font-size:14px;line-height:1.45}
+.gold-standard-path:hover{background:#174675}
+.gold-standard-path .path-arrow{font-size:26px;color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:3px solid #236AB0;outline-offset:4px}
+@media(min-width:768px) and (max-width:1180px){nav .nav-container{flex-wrap:wrap;justify-content:space-between;gap:6px 16px}nav .nav-links{order:3;width:100%;justify-content:space-between;flex-wrap:wrap;gap:8px 18px}nav .nav-links a{font-size:13px}nav img.logo{width:170px}}
+@media(max-width:767px){nav .nav-container{padding:9px 12px;gap:6px}nav img.logo{width:146px}nav .cta-btn{font-size:12px;padding:9px 10px}nav .mobile-menu-btn{padding:5px}.gold-standard-home .hero{padding:38px 18px 32px;text-align:left}.gold-standard-home .hero::before{display:none}.gold-standard-home .hero-content{width:100%;max-width:none}.gold-standard-home .hero h1{font-size:clamp(38px,10vw,52px)}.gold-standard-home .hero-buttons{align-items:stretch}.gold-standard-home .hero-buttons a{max-width:none}.gold-standard-home .trust-row{gap:6px}.gold-standard-paths-inner{grid-template-columns:1fr}.gold-standard-paths{padding:18px}.gold-standard-path{padding:15px}}
+@media(max-width:380px){nav img.logo{width:124px}nav .cta-btn{font-size:11px;padding:9px 7px}.gold-standard-home .hero-form-row{grid-template-columns:1fr}}

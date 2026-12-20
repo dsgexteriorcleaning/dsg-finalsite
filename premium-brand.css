@@ -1,8 +1,8 @@
 /* DSG Premium Brand Refresh — site-wide presentation layer */
 :root{
-  --dsg-navy:#102a43;
+  --dsg-navy:#0C294B;
   --dsg-navy-2:#163b63;
-  --dsg-gold:#d4af37;
+  --dsg-gold:#F5C329;
   --dsg-gold-soft:#f3e4a4;
   --dsg-ink:#102033;
   --dsg-muted:#5b6b7b;
@@ -174,3 +174,5 @@ footer{background:#081827;padding-top:72px}
   .gallery-carousel-wrap{padding-left:30px!important;padding-right:30px!important}
   .program-box::before{min-height:285px}
 }
+
+nav img.logo{height:auto}
