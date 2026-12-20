@@ -76,3 +76,32 @@ html.dsg-gold-standard .gold-standard-home .hero-form-row button#hqfSubmit {back
  html.dsg-gold-standard :is(.local-btn,.btn-primary-hero,.btn-secondary-hero) {max-width:100%;white-space:normal;text-align:center}
 }
 @media(max-width:380px){html.dsg-gold-standard nav img.logo {width:124px}html.dsg-gold-standard nav .cta-btn {font-size:11px;padding:9px 7px}}
+
+/* Navigation lists must not inherit native list markers (which get clipped by
+   the scrollable dropdown panel). Draw only the actual link markers inside. */
+html.dsg-gold-standard nav .nav-links,
+html.dsg-gold-standard nav .nav-links li,
+html.dsg-gold-standard nav .dropdown-menu {
+  list-style: none !important;
+}
+html.dsg-gold-standard nav .dropdown-menu > li:not(.dropdown-divider) {
+  margin: 0;
+}
+html.dsg-gold-standard nav .dropdown-menu > li > a {
+  position: relative;
+  padding-left: 26px;
+}
+html.dsg-gold-standard nav .dropdown-menu > li > a::before {
+  content: "";
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+html.dsg-gold-standard nav .dropdown-menu > .dropdown-title {
+  padding-left: 12px;
+}
