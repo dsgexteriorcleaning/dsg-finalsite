@@ -152,6 +152,12 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
+  // Link to regional service pages from the Services menu.
+  serviceMenus.forEach((menu) => {
+    if (!menu.querySelector('a[href*="window-cleaning.html"]') || menu.querySelector('a[href*="exterior-cleaning-rockland-county"]')) return;
+    menu.insertAdjacentHTML('beforeend', '<li class="dropdown-divider"></li><li class="dropdown-title">Regional Service Areas</li><li><a href="exterior-cleaning-rockland-county.html">Exterior Cleaning — Rockland County</a></li><li><a href="exterior-cleaning-orange-county.html">Exterior Cleaning — Orange County</a></li><li><a href="exterior-cleaning-bronx-ny.html">Exterior Cleaning — Bronx</a></li>');
+  });
+
   // Seasonal acquisition banner on the homepage only.
   if (isHome && !document.querySelector(".dsg-seasonal-banner")) {
     const nav = document.querySelector("nav");
