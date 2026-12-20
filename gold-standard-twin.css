@@ -105,3 +105,6 @@ html.dsg-gold-standard nav .dropdown-menu > li > a::before {
 html.dsg-gold-standard nav .dropdown-menu > .dropdown-title {
   padding-left: 12px;
 }
+
+/* Keep the approved wordmark in the HTML authoritative even when legacy CSS is cached. */
+html.dsg-gold-standard nav img.logo, html.dsg-gold-standard footer img.footer-logo { content: normal !important; }

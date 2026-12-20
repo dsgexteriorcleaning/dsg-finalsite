@@ -1061,7 +1061,7 @@ footer {
 :root{--navy:#0C294B;--gold:#F5C329;--dark:#081D35;--accent:#0C294B;--gray:#3B526A;--light-gray:#F2F5F8}
 nav{background:var(--gold);border-bottom:3px solid var(--navy);backdrop-filter:none}
 nav .nav-container{gap:18px;padding:10px 22px;max-width:1440px}
-nav img.logo{content:url('/dsg-gold-standard.svg');width:190px;height:auto;display:block}
+nav img.logo{width:190px;height:auto;display:block}
 nav .nav-links{align-items:center;gap:clamp(10px,1.35vw,22px)}
 nav .nav-links a{font-weight:700;color:var(--navy);font-size:14px}
 nav .nav-links a:hover{color:var(--navy);text-decoration:underline;text-underline-offset:4px}
@@ -1072,7 +1072,7 @@ nav .mobile-menu-btn span{background:var(--navy)}
 nav .nav-links.active{align-items:stretch;gap:0}
 nav .nav-links.active a{font-size:16px}
 footer{background:var(--navy);border-top:5px solid var(--gold)}
-footer img.footer-logo{content:url('/dsg-gold-standard-reverse.svg');width:min(100%,260px);height:auto;display:block}
+footer img.footer-logo{width:min(100%,260px);height:auto;display:block}
 .btn-hero-primary,.btn-cta-primary,.btn-primary-large{box-shadow:none}
 .btn-hero-primary:hover,.btn-cta-primary:hover{background:#e9b51d}
 .review-stars{color:#9A6700}
