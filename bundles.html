@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dsg-gold-standard">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,7 +11,7 @@
         .bundles-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px; margin: 60px 0; }
         .bundle-card-large { background: white; padding: 48px 36px; border-radius: 16px; border: 3px solid #e2e8f0; box-shadow: 0 8px 30px rgba(0,0,0,0.1); transition: all 0.3s; }
         .bundle-card-large:hover { transform: translateY(-8px); box-shadow: 0 16px 50px rgba(0,0,0,0.15); }
-        .bundle-card-large.featured { border-color: var(--gold); transform: scale(1.05); box-shadow: 0 12px 40px rgba(212,175,55,0.3); }
+        .bundle-card-large.featured { border-color: var(--gold); transform: scale(1.05); box-shadow: 0 12px 40px rgba(245,195,41,0.3); }
         .bundle-card-large.featured::before { content: 'MOST POPULAR'; position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: var(--gold); color: var(--navy); padding: 8px 24px; border-radius: 20px; font-size: 12px; font-weight: 800; }
         .bundle-icon { font-size: 64px; margin-bottom: 20px; }
         .bundle-title { font-size: 32px; font-weight: 900; color: var(--navy); margin-bottom: 16px; }
@@ -35,11 +35,14 @@
   gtag('js', new Date());
   gtag('config', 'G-94B0E9VKL1');
 </script>
+  <link rel="icon" type="image/svg+xml" href="/dsg-gold-standard-icon.svg">
+  <meta name="theme-color" content="#F5C329">
+  <link rel="stylesheet" href="/gold-standard.css?v=20261220-2">
 </head>
-<body>
+<body data-dsg-page="residential">
     <<nav>
     <div class="nav-container">
-        <a href="index.html"><img src="dsg-gold-standard.svg" alt="DSG Exterior Cleaning" class="logo"></a>
+        <a href="index.html"><img src="/dsg-gold-standard.svg" alt="DSG Exterior Cleaning" class="logo"></a>
         <button class="mobile-menu-btn" aria-label="Menu" aria-expanded="false" type="button">
             <span></span><span></span><span></span>
         </button>
@@ -82,9 +85,9 @@
                     <li><a href="commercial.html">Commercial Services</a></li>
                     <li class="dropdown-divider"></li>
                     <li class="dropdown-title">Who We Serve</li>
-                    <li><a href="commercial-property managers.html">Property Managers & HOAs</a></li>
+                    <li><a href="commercial-property-managers.html">Property Managers & HOAs</a></li>
                     <li><a href="commercial-restaurants.html">Restaurants & Food Service</a></li>
-                    <li><a href="commercial-retail office.html">Retail & Office Buildings</a></li>
+                    <li><a href="commercial-retail-office.html">Retail & Office Buildings</a></li>
                     <li class="dropdown-divider"></li>
                     <li><a href="commercial-quote.html">Get Commercial Quote →</a></li>
                 </ul>
@@ -244,7 +247,7 @@
      <footer>
         <div class="footer-container">
             <div class="footer-section">
-                <img src="dsg-gold-standard-reverse.svg" alt="DSG Exterior Cleaning" class="footer-logo">
+                <img src="/dsg-gold-standard-reverse.svg" alt="DSG Exterior Cleaning" class="footer-logo">
                 <p class="footer-tagline">Setting the Standard.</p>
                 <p class="footer-description">Serving Westchester, Putnam, and Dutchess Counties with expert exterior cleaning services.</p>
             </div>
