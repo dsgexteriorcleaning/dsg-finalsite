@@ -1,0 +1,78 @@
+/* DSG Gold Standard — shared design system for every public page */
+html.dsg-gold-standard {
+  --navy:#0C294B; --gold:#F5C329; --dark:#081D35; --accent:#0C294B; --gray:#3B526A; --light-gray:#F2F5F8; --white:#fff;
+  --dsg-navy:#0C294B; --dsg-navy-2:#163b63; --dsg-gold:#F5C329; --dsg-dark:#081D35; --dsg-ink:#0C294B; --dsg-muted:#3B526A;
+  --dsg-gold-soft:#FFF4CD; --dsg-surface:#F2F5F8; --dsg-line:#E2E8F0;
+}
+html.dsg-gold-standard body {color:var(--dark);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol"}
+/* The logo, header and footer are the same on service pages, articles and forms. */
+html.dsg-gold-standard nav {background:var(--gold);border-bottom:3px solid var(--navy);backdrop-filter:none;box-shadow:0 4px 16px rgba(12,41,75,.09)}
+html.dsg-gold-standard nav .nav-container {max-width:1440px;padding:10px 22px;gap:18px}
+html.dsg-gold-standard nav img.logo {display:block;width:190px;height:auto;max-width:100%;object-fit:contain}
+html.dsg-gold-standard nav .nav-links {gap:clamp(10px,1.35vw,22px);align-items:center}
+html.dsg-gold-standard nav .nav-links a {color:var(--navy);font-weight:700;font-size:14px}
+html.dsg-gold-standard nav .nav-links a:hover {color:var(--navy);text-decoration:underline;text-underline-offset:4px}
+html.dsg-gold-standard nav .dropdown-menu a {color:var(--navy)!important}
+html.dsg-gold-standard nav .dropdown-menu a:hover {background:#FFF4CD}
+html.dsg-gold-standard nav .cta-btn {background:var(--navy);color:white;padding:12px 17px;white-space:nowrap;box-shadow:none}
+html.dsg-gold-standard nav .cta-btn:hover {background:#174675;color:white}
+html.dsg-gold-standard nav .mobile-menu-btn span {background:var(--navy)}
+html.dsg-gold-standard footer {background:var(--navy);border-top:5px solid var(--gold);color:white}
+html.dsg-gold-standard footer img.footer-logo {width:min(100%,250px);height:auto;display:block;object-fit:contain}
+html.dsg-gold-standard footer .footer-tagline,html.dsg-gold-standard footer h3,html.dsg-gold-standard footer h4 {color:var(--gold)}
+html.dsg-gold-standard footer a:hover {color:var(--gold)}
+html.dsg-gold-standard .gold-compact-footer {display:flex;justify-content:center;align-items:center;flex-direction:column;gap:12px;padding:24px 18px 0;text-align:center}
+html.dsg-gold-standard .gold-compact-footer img.footer-logo {width:min(220px,80vw)}
+html.dsg-gold-standard .gold-compact-footer a {color:#fff;text-decoration:underline;text-underline-offset:4px;font-weight:600}
+html.dsg-gold-standard .gold-compact-footer .compact-contact {display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+html.dsg-gold-standard a:focus-visible,html.dsg-gold-standard button:focus-visible {outline:3px solid #236AB0;outline-offset:4px}
+/* Residential service pages use signature gold, with dark and accessible calls to action. */
+html.dsg-gold-standard body[data-dsg-page="residential"] :is(.page-hero,.local-hero) {background:var(--gold);color:var(--navy);border-bottom:5px solid var(--navy)}
+html.dsg-gold-standard body[data-dsg-page="residential"] :is(.page-hero,.local-hero) h1 {color:var(--navy);font-weight:900;letter-spacing:-.035em;line-height:1.07;text-wrap:balance}
+html.dsg-gold-standard body[data-dsg-page="residential"] :is(.page-hero,.local-hero) p {color:var(--navy);opacity:1;max-width:820px;margin-left:auto;margin-right:auto}
+html.dsg-gold-standard body[data-dsg-page="residential"] :is(.page-hero,.local-hero) :is(.btn-cta-primary,.btn-hero-primary,.local-btn:not(.alt)) {background:var(--navy)!important;color:white!important;box-shadow:none}
+html.dsg-gold-standard body[data-dsg-page="residential"] :is(.page-hero,.local-hero) :is(.btn-cta-secondary,.btn-hero-secondary,.local-btn.alt) {background:transparent!important;border:2px solid var(--navy);color:var(--navy)!important}
+html.dsg-gold-standard body[data-dsg-page="residential"] :is(.page-hero,.local-hero) :is(.btn-cta-secondary,.local-btn.alt):hover {background:white!important}
+html.dsg-gold-standard body[data-dsg-page="residential"] :is(.page-hero,.local-hero) :is(.hero-badge,.local-kicker) {background:var(--navy);color:white;border-color:var(--navy)}
+html.dsg-gold-standard .local-btn {background:var(--gold);color:var(--navy);border:2px solid transparent}
+html.dsg-gold-standard .local-btn.alt {background:var(--navy);color:white}
+/* Commercial, quote, blog and informational pages use the navy-led Gold Standard variant. */
+html.dsg-gold-standard body:not([data-dsg-page="residential"]) :is(.page-hero,.local-hero,.quote-hero,.blog-hero,.policy-hero,.thankyou-hero,.holiday-hero,.holiday-quote-hero) {background:var(--navy);color:white;border-bottom:5px solid var(--gold)}
+html.dsg-gold-standard body:not([data-dsg-page="residential"]) :is(.page-hero,.local-hero,.quote-hero,.blog-hero,.policy-hero,.thankyou-hero,.holiday-hero,.holiday-quote-hero,.veterans-hero) h1 {color:var(--gold);font-weight:900;letter-spacing:-.035em;line-height:1.07;text-wrap:balance}
+html.dsg-gold-standard .veterans-hero {border-bottom:5px solid var(--gold)}
+html.dsg-gold-standard .veterans-hero .btn-cta-primary {background:var(--gold)!important;color:var(--navy)!important}
+html.dsg-gold-standard .thankyou-hero .checkmark-circle {background:var(--gold);color:var(--navy);border-color:var(--gold)}
+html.dsg-gold-standard .blog-hero::before {display:none}
+html.dsg-gold-standard :is(.btn-primary-hero,.holiday-btn.primary) {background:var(--gold);color:var(--navy);box-shadow:none}
+html.dsg-gold-standard :is(.btn-secondary-hero,.holiday-btn.secondary) {border-color:rgba(255,255,255,.7);color:white}
+html.dsg-gold-standard .gold-compact-footer .footer-logo {margin:0 auto}
+html.dsg-gold-standard .final-cta {background:var(--navy);border-top:5px solid var(--gold)}
+html.dsg-gold-standard .final-cta h2 {color:var(--gold)}
+html.dsg-gold-standard :is(.feature-card,.local-card,.service-card,.reason-card,.biz-type,.svc-card,.value-card) h3 {color:var(--navy)}
+html.dsg-gold-standard .review-stars {color:#9A6700}
+html.dsg-gold-standard .section-header h2 {color:var(--navy)}
+html.dsg-gold-standard .dsg-seasonal-banner {background:var(--navy);border-bottom:1px solid var(--gold)}
+html.dsg-gold-standard .dsg-seasonal-banner a {color:var(--gold)}
+html.dsg-gold-standard .dsg-mobile-conversion-bar {background:var(--navy);border-top:2px solid var(--gold)}
+html.dsg-gold-standard .dsg-mobile-quote {background:var(--gold);color:var(--navy)}
+html.dsg-gold-standard .gold-standard-home .hero-form-row button#hqfSubmit {background:var(--gold);color:var(--navy)}
+/* Shared responsive rules, including legacy articles with independent navigation scripts. */
+@media(min-width:768px) and (max-width:1180px) {
+ html.dsg-gold-standard nav .nav-container {flex-wrap:wrap;justify-content:space-between;gap:6px 16px}
+ html.dsg-gold-standard nav .nav-links {order:3;width:100%;justify-content:space-between;flex-wrap:wrap;gap:8px 18px}
+ html.dsg-gold-standard nav img.logo {width:170px}
+ html.dsg-gold-standard nav .nav-links a {font-size:13px}
+}
+@media(max-width:767px){
+ html.dsg-gold-standard nav .nav-container {padding:9px 12px;gap:6px;flex-wrap:nowrap}
+ html.dsg-gold-standard nav img.logo {width:146px}
+ html.dsg-gold-standard nav .cta-btn {font-size:12px;padding:9px 10px}
+ html.dsg-gold-standard nav .mobile-menu-btn {padding:5px}
+ html.dsg-gold-standard nav .nav-links.active {align-items:stretch;gap:0}
+ html.dsg-gold-standard nav .nav-links.active a {font-size:16px}
+ html.dsg-gold-standard body[data-dsg-page="article"] nav .nav-dropdown.active .dropdown-menu {display:block}
+ html.dsg-gold-standard :is(.page-hero,.local-hero,.quote-hero,.blog-hero,.policy-hero,.thankyou-hero,.veterans-hero) h1 {font-size:clamp(30px,8vw,44px);overflow-wrap:break-word}
+ html.dsg-gold-standard body[data-dsg-page="residential"] :is(.page-hero,.local-hero) {padding:46px 18px}
+ html.dsg-gold-standard :is(.local-btn,.btn-primary-hero,.btn-secondary-hero) {max-width:100%;white-space:normal;text-align:center}
+}
+@media(max-width:380px){html.dsg-gold-standard nav img.logo {width:124px}html.dsg-gold-standard nav .cta-btn {font-size:11px;padding:9px 7px}}

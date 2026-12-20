@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dsg-gold-standard">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,12 +10,12 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
         :root {
-            --pm-green: #1F5C2E;
-            --pm-green-light: #E2EFDA;
-            --pm-green-mid: #2E7D42;
+            --pm-green: #0C294B;
+            --pm-green-light: #FFF4CD;
+            --pm-green-mid: #163b63;
         }
         .page-hero {
-            background: linear-gradient(135deg, #1B3A6B 0%, #1F5C2E 100%);
+            background: linear-gradient(135deg, #0C294B 0%, #1F5C2E 100%);
             color: white;
             padding: 70px 20px 80px;
             text-align: center;
@@ -40,7 +40,7 @@
             padding: 14px 28px; border-radius: 10px; font-weight: 700; font-size: 16px;
             text-decoration: none; transition: all 0.2s;
         }
-        .btn-primary-hero { background: #D4AF37; color: #1B3A6B; }
+        .btn-primary-hero { background: #F5C329; color: #0C294B; }
         .btn-secondary-hero { background: rgba(255,255,255,0.15); border: 2px solid rgba(255,255,255,0.5); color: white; }
         .trust-pills { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 28px; }
         .trust-pills span { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 600; }
@@ -49,7 +49,7 @@
         .content-section.alt { background: #f8fafc; }
         .container { max-width: 1100px; margin: 0 auto; }
         .section-header { text-align: center; margin-bottom: 48px; }
-        .section-header h2 { font-size: clamp(26px, 4vw, 38px); font-weight: 800; color: #1B3A6B; margin-bottom: 12px; }
+        .section-header h2 { font-size: clamp(26px, 4vw, 38px); font-weight: 800; color: #0C294B; margin-bottom: 12px; }
         .section-header p { font-size: 17px; color: #6b7280; max-width: 600px; margin: 0 auto; }
 
         /* Why PM choose DSG */
@@ -62,7 +62,7 @@
             border-top: 4px solid var(--pm-green);
         }
         .reason-card .icon { font-size: 28px; margin-bottom: 14px; }
-        .reason-card h3 { font-size: 18px; font-weight: 700; color: #1B3A6B; margin-bottom: 10px; }
+        .reason-card h3 { font-size: 18px; font-weight: 700; color: #0C294B; margin-bottom: 10px; }
         .reason-card p { font-size: 15px; color: #6b7280; line-height: 1.7; }
 
         /* Services for PM */
@@ -77,7 +77,7 @@
             align-items: flex-start;
         }
         .svc-item .svc-icon { font-size: 24px; flex-shrink: 0; margin-top: 2px; }
-        .svc-item h4 { font-size: 16px; font-weight: 700; color: #1B3A6B; margin-bottom: 6px; }
+        .svc-item h4 { font-size: 16px; font-weight: 700; color: #0C294B; margin-bottom: 6px; }
         .svc-item p { font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0; }
 
         /* Contract tiers */
@@ -97,12 +97,12 @@
             border-radius: 12px; font-size: 11px; font-weight: 700; text-transform: uppercase;
             letter-spacing: 0.06em; white-space: nowrap;
         }
-        .tier-card h3 { font-size: 20px; font-weight: 800; color: #1B3A6B; margin-bottom: 8px; }
+        .tier-card h3 { font-size: 20px; font-weight: 800; color: #0C294B; margin-bottom: 8px; }
         .tier-card .tier-save { font-size: 13px; color: var(--pm-green); font-weight: 700; margin-bottom: 16px; }
         .tier-card ul { text-align: left; list-style: none; padding: 0; margin: 0 0 24px; }
         .tier-card ul li { font-size: 14px; color: #374151; padding: 6px 0; border-bottom: 1px solid rgba(0,0,0,0.06); }
         .tier-card ul li::before { content: "✓ "; color: var(--pm-green); font-weight: 700; }
-        .tier-card a { display: block; padding: 12px; border-radius: 8px; font-weight: 700; font-size: 15px; text-decoration: none; background: #1B3A6B; color: white; }
+        .tier-card a { display: block; padding: 12px; border-radius: 8px; font-weight: 700; font-size: 15px; text-decoration: none; background: #0C294B; color: white; }
         .tier-card.featured a { background: var(--pm-green); }
 
         /* COI / Process */
@@ -115,16 +115,16 @@
             border: 1px solid #e5e7eb;
         }
         .step-num {
-            width: 44px; height: 44px; background: #1B3A6B; color: white;
+            width: 44px; height: 44px; background: #0C294B; color: white;
             border-radius: 50%; display: flex; align-items: center; justify-content: center;
             font-size: 18px; font-weight: 900; margin: 0 auto 14px;
         }
-        .step h4 { font-size: 16px; font-weight: 700; color: #1B3A6B; margin-bottom: 8px; }
+        .step h4 { font-size: 16px; font-weight: 700; color: #0C294B; margin-bottom: 8px; }
         .step p { font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0; }
 
         /* COI callout */
         .coi-box {
-            background: #1B3A6B;
+            background: #0C294B;
             color: white;
             border-radius: 16px;
             padding: 40px;
@@ -137,16 +137,16 @@
         }
         .coi-box h3 { font-size: 24px; font-weight: 800; margin-bottom: 10px; }
         .coi-box p { font-size: 15px; opacity: 0.88; line-height: 1.6; margin: 0; }
-        .coi-box a { display: inline-block; background: #D4AF37; color: #1B3A6B; padding: 14px 28px; border-radius: 10px; font-weight: 700; font-size: 15px; text-decoration: none; white-space: nowrap; }
+        .coi-box a { display: inline-block; background: #F5C329; color: #0C294B; padding: 14px 28px; border-radius: 10px; font-weight: 700; font-size: 15px; text-decoration: none; white-space: nowrap; }
         @media (max-width: 600px) { .coi-box { grid-template-columns: 1fr; text-align: center; } }
 
         /* Final CTA */
-        .final-cta { background: linear-gradient(135deg, #1B3A6B 0%, #1F5C2E 100%); color: white; padding: 70px 20px; text-align: center; }
+        .final-cta { background: linear-gradient(135deg, #0C294B 0%, #1F5C2E 100%); color: white; padding: 70px 20px; text-align: center; }
         .final-cta h2 { font-size: clamp(26px, 4vw, 38px); font-weight: 900; margin-bottom: 14px; }
         .final-cta p { font-size: 17px; opacity: 0.88; max-width: 560px; margin: 0 auto 32px; }
         .final-cta .cta-buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
         .final-cta .cta-buttons a { padding: 15px 30px; border-radius: 10px; font-weight: 700; font-size: 16px; text-decoration: none; }
-        .btn-cta-primary { background: #D4AF37; color: #1B3A6B; }
+        .btn-cta-primary { background: #F5C329; color: #0C294B; }
         .btn-cta-secondary { background: rgba(255,255,255,0.15); border: 2px solid rgba(255,255,255,0.4); color: white; }
         .final-perks { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; margin-top: 28px; font-size: 14px; opacity: 0.88; }
     </style>
@@ -158,12 +158,16 @@
   gtag('js', new Date());
   gtag('config', 'G-94B0E9VKL1');
 </script>
+  <link rel="icon" type="image/svg+xml" href="/dsg-gold-standard-icon.svg">
+  <meta name="theme-color" content="#F5C329">
+  <link rel="stylesheet" href="/gold-standard.css?v=20261220-2">
+  <link rel="canonical" href="https://dsgclean.com/commercial-property-managers">
 </head>
-<body>
+<body data-dsg-page="commercial">
 
 <nav>
     <div class="nav-container">
-        <a href="index.html"><img src="logo.png" alt="DSG Exterior Cleaning" class="logo"></a>
+        <a href="index.html"><img src="/dsg-gold-standard.svg" alt="DSG Exterior Cleaning" class="logo"></a>
         <button class="mobile-menu-btn" aria-label="Menu" aria-expanded="false" type="button">
             <span></span><span></span><span></span>
         </button>
@@ -443,8 +447,8 @@
 <footer>
     <div class="footer-container">
         <div class="footer-section">
-            <img src="logo-fixed.png" alt="DSG Exterior Cleaning" class="footer-logo">
-            <p class="footer-tagline">Professional Care for Your Home</p>
+            <img src="/dsg-gold-standard-reverse.svg" alt="DSG Exterior Cleaning" class="footer-logo">
+            <p class="footer-tagline">Setting the Standard.</p>
             <p class="footer-description">Serving Westchester, Putnam, and Dutchess Counties with expert exterior cleaning services.</p>
         </div>
         <div class="footer-section">

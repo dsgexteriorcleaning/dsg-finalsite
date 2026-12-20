@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dsg-gold-standard">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,12 +10,12 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
         :root {
-            --rest-red: #7B2D00;
-            --rest-red-light: #FCE4D6;
-            --rest-orange: #C05528;
+            --rest-red: #0C294B;
+            --rest-red-light: #FFF4CD;
+            --rest-orange: #163b63;
         }
         .page-hero {
-            background: linear-gradient(135deg, #1B3A6B 0%, #7B2D00 100%);
+            background: linear-gradient(135deg, #0C294B 0%, #7B2D00 100%);
             color: white;
             padding: 70px 20px 80px;
             text-align: center;
@@ -37,7 +37,7 @@
         .page-hero p { font-size: 18px; opacity: 0.9; max-width: 620px; margin: 0 auto 28px; line-height: 1.6; }
         .hero-ctas { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
         .hero-ctas a { padding: 14px 28px; border-radius: 10px; font-weight: 700; font-size: 16px; text-decoration: none; }
-        .btn-primary-hero { background: #D4AF37; color: #1B3A6B; }
+        .btn-primary-hero { background: #F5C329; color: #0C294B; }
         .btn-secondary-hero { background: rgba(255,255,255,0.15); border: 2px solid rgba(255,255,255,0.5); color: white; }
         .trust-pills { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 28px; }
         .trust-pills span { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 600; }
@@ -46,7 +46,7 @@
         .content-section.alt { background: #f8fafc; }
         .container { max-width: 1100px; margin: 0 auto; }
         .section-header { text-align: center; margin-bottom: 48px; }
-        .section-header h2 { font-size: clamp(26px, 4vw, 38px); font-weight: 800; color: #1B3A6B; margin-bottom: 12px; }
+        .section-header h2 { font-size: clamp(26px, 4vw, 38px); font-weight: 800; color: #0C294B; margin-bottom: 12px; }
         .section-header p { font-size: 17px; color: #6b7280; max-width: 600px; margin: 0 auto; }
 
         /* Problem section */
@@ -70,7 +70,7 @@
             border-top: 4px solid var(--rest-red);
         }
         .svc-card .icon { font-size: 28px; margin-bottom: 14px; }
-        .svc-card h3 { font-size: 18px; font-weight: 700; color: #1B3A6B; margin-bottom: 10px; }
+        .svc-card h3 { font-size: 18px; font-weight: 700; color: #0C294B; margin-bottom: 10px; }
         .svc-card p { font-size: 15px; color: #6b7280; line-height: 1.7; margin-bottom: 14px; }
         .svc-card ul { list-style: none; padding: 0; margin: 0; }
         .svc-card ul li { font-size: 14px; color: #374151; padding: 4px 0; }
@@ -78,7 +78,7 @@
 
         /* Dumpster pad highlight */
         .dumpster-highlight {
-            background: #1B3A6B;
+            background: #0C294B;
             color: white;
             border-radius: 16px;
             padding: 48px 40px;
@@ -90,8 +90,8 @@
         .dumpster-highlight p { font-size: 16px; opacity: 0.88; line-height: 1.7; max-width: 600px; margin: 0 auto 28px; }
         .dumpster-highlight .pricing-pill {
             display: inline-block;
-            background: #D4AF37;
-            color: #1B3A6B;
+            background: #F5C329;
+            color: #0C294B;
             padding: 10px 24px;
             border-radius: 24px;
             font-weight: 800;
@@ -101,7 +101,7 @@
         .dumpster-highlight a {
             display: inline-block;
             background: white;
-            color: #1B3A6B;
+            color: #0C294B;
             padding: 14px 28px;
             border-radius: 10px;
             font-weight: 700;
@@ -118,7 +118,7 @@
             padding: 28px 20px;
             border: 1px solid #e5e7eb;
         }
-        .timing-card .time { font-size: 22px; font-weight: 900; color: #1B3A6B; margin-bottom: 6px; }
+        .timing-card .time { font-size: 22px; font-weight: 900; color: #0C294B; margin-bottom: 6px; }
         .timing-card h4 { font-size: 15px; font-weight: 700; color: #374151; margin-bottom: 8px; }
         .timing-card p { font-size: 13px; color: #6b7280; line-height: 1.6; margin: 0; }
 
@@ -132,7 +132,7 @@
             margin: 0 auto;
             text-align: center;
         }
-        .contract-box h3 { font-size: 24px; font-weight: 800; color: #1B3A6B; margin-bottom: 12px; }
+        .contract-box h3 { font-size: 24px; font-weight: 800; color: #0C294B; margin-bottom: 12px; }
         .contract-box p { font-size: 15px; color: #374151; line-height: 1.7; max-width: 580px; margin: 0 auto 24px; }
         .contract-options { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 28px; }
         .contract-option {
@@ -143,17 +143,17 @@
             text-align: center;
             min-width: 150px;
         }
-        .contract-option .freq { font-size: 16px; font-weight: 800; color: #1B3A6B; margin-bottom: 4px; }
+        .contract-option .freq { font-size: 16px; font-weight: 800; color: #0C294B; margin-bottom: 4px; }
         .contract-option .save { font-size: 12px; color: var(--rest-red); font-weight: 700; }
-        .contract-box a { display: inline-block; background: #1B3A6B; color: white; padding: 14px 32px; border-radius: 10px; font-weight: 700; font-size: 16px; text-decoration: none; }
+        .contract-box a { display: inline-block; background: #0C294B; color: white; padding: 14px 32px; border-radius: 10px; font-weight: 700; font-size: 16px; text-decoration: none; }
 
         /* Final CTA */
-        .final-cta { background: linear-gradient(135deg, #1B3A6B 0%, #7B2D00 100%); color: white; padding: 70px 20px; text-align: center; }
+        .final-cta { background: linear-gradient(135deg, #0C294B 0%, #7B2D00 100%); color: white; padding: 70px 20px; text-align: center; }
         .final-cta h2 { font-size: clamp(26px, 4vw, 38px); font-weight: 900; margin-bottom: 14px; }
         .final-cta p { font-size: 17px; opacity: 0.88; max-width: 560px; margin: 0 auto 32px; }
         .final-cta .cta-buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
         .final-cta .cta-buttons a { padding: 15px 30px; border-radius: 10px; font-weight: 700; font-size: 16px; text-decoration: none; }
-        .btn-cta-primary { background: #D4AF37; color: #1B3A6B; }
+        .btn-cta-primary { background: #F5C329; color: #0C294B; }
         .btn-cta-secondary { background: rgba(255,255,255,0.15); border: 2px solid rgba(255,255,255,0.4); color: white; }
         .final-perks { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; margin-top: 28px; font-size: 14px; opacity: 0.88; }
     </style>
@@ -165,12 +165,15 @@
   gtag('js', new Date());
   gtag('config', 'G-94B0E9VKL1');
 </script>
+  <link rel="icon" type="image/svg+xml" href="/dsg-gold-standard-icon.svg">
+  <meta name="theme-color" content="#F5C329">
+  <link rel="stylesheet" href="/gold-standard.css?v=20261220-2">
 </head>
-<body>
+<body data-dsg-page="commercial">
 
 <nav>
     <div class="nav-container">
-        <a href="index.html"><img src="dsg-gold-standard.svg" alt="DSG Exterior Cleaning" class="logo"></a>
+        <a href="index.html"><img src="/dsg-gold-standard.svg" alt="DSG Exterior Cleaning" class="logo"></a>
         <button class="mobile-menu-btn" aria-label="Menu" aria-expanded="false" type="button">
             <span></span><span></span><span></span>
         </button>
@@ -205,9 +208,9 @@
                     <li><a href="commercial.html">Commercial Services</a></li>
                     <li class="dropdown-divider"></li>
                     <li class="dropdown-title">Who We Serve</li>
-                    <li><a href="commercial-property managers.html">Property Managers & HOAs</a></li>
+                    <li><a href="commercial-property-managers.html">Property Managers & HOAs</a></li>
                     <li><a href="commercial-restaurants.html">Restaurants & Food Service</a></li>
-                    <li><a href="commercial-retail office.html">Retail & Office Buildings</a></li>
+                    <li><a href="commercial-retail-office.html">Retail & Office Buildings</a></li>
                     <li class="dropdown-divider"></li>
                     <li><a href="commercial-quote.html">Get Commercial Quote →</a></li>
                 </ul>
@@ -436,7 +439,7 @@
 <footer>
     <div class="footer-container">
         <div class="footer-section">
-            <img src="dsg-gold-standard-reverse.svg" alt="DSG Exterior Cleaning" class="footer-logo">
+            <img src="/dsg-gold-standard-reverse.svg" alt="DSG Exterior Cleaning" class="footer-logo">
             <p class="footer-tagline">Setting the Standard.</p>
             <p class="footer-description">Serving Westchester, Putnam, and Dutchess Counties with expert exterior cleaning services.</p>
         </div>

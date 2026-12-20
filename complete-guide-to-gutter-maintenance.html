@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dsg-gold-standard">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,7 +12,7 @@
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
-            --navy: #1e3a5f; --gold: #d4af37; --accent: #2563eb; --dark: #0f172a;
+            --navy: #0C294B; --gold: #F5C329; --accent: #2563eb; --dark: #0f172a;
             --gray: #475569; --light-gray: #f8fafc; --white: #ffffff;
         }
         body { font-family: 'Inter', -apple-system, sans-serif; color: var(--dark); line-height: 1.6; -webkit-font-smoothing: antialiased; }
@@ -83,13 +83,13 @@
             }
         }
         
-        .cta-btn { background: var(--gold); color: var(--navy); padding: 12px 24px; border-radius: 8px; font-size: 15px; font-weight: 700; text-decoration: none; transition: all 0.3s; box-shadow: 0 4px 12px rgba(212,175,55,0.3); }
-        .cta-btn:hover { background: #c5a028; transform: translateY(-2px); box-shadow: 0 6px 16px rgba(212,175,55,0.4); }
+        .cta-btn { background: var(--gold); color: var(--navy); padding: 12px 24px; border-radius: 8px; font-size: 15px; font-weight: 700; text-decoration: none; transition: all 0.3s; box-shadow: 0 4px 12px rgba(245,195,41,0.3); }
+        .cta-btn:hover { background: #c5a028; transform: translateY(-2px); box-shadow: 0 6px 16px rgba(245,195,41,0.4); }
         .mobile-menu-btn { display: none; background: none; border: none; cursor: pointer; padding: 8px; position: relative; z-index: 1001; flex-direction: column; align-items: center; justify-content: center; }
         .mobile-menu-btn span { display: block; width: 28px; height: 3px; background: var(--navy); margin: 5px 0; transition: all 0.3s ease; border-radius: 2px; }
         
         .blog-hero { background: linear-gradient(135deg, var(--navy) 0%, #2d5a7b 100%); color: white; padding: 80px 20px 60px; text-align: center; position: relative; overflow: hidden; }
-        .blog-hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="rgba(212,175,55,0.1)" d="M0,96L48,112C96,128,192,160,288,165.3C384,171,480,149,576,128C672,107,768,85,864,90.7C960,96,1056,128,1152,133.3C1248,139,1344,117,1392,106.7L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>') bottom center no-repeat; background-size: cover; }
+        .blog-hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="rgba(245,195,41,0.1)" d="M0,96L48,112C96,128,192,160,288,165.3C384,171,480,149,576,128C672,107,768,85,864,90.7C960,96,1056,128,1152,133.3C1248,139,1344,117,1392,106.7L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>') bottom center no-repeat; background-size: cover; }
         .blog-hero-content { max-width: 900px; margin: 0 auto; position: relative; z-index: 1; }
         .blog-hero h1 { font-size: clamp(32px, 6vw, 48px); font-weight: 900; margin-bottom: 20px; letter-spacing: -1px; line-height: 1.2; }
         .blog-meta { display: flex; justify-content: center; gap: 24px; margin-top: 24px; font-size: 14px; font-weight: 600; flex-wrap: wrap; }
@@ -123,8 +123,8 @@
         .cta-section p { font-size: 17px; margin-bottom: 28px; opacity: 1; color: rgba(255, 255, 255, 0.95); }
         .cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
         .btn { display: inline-block; padding: 16px 32px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 16px; transition: all 0.3s; cursor: pointer; border: none; }
-        .btn-primary { background: var(--gold); color: var(--navy); box-shadow: 0 6px 20px rgba(212,175,55,0.4); }
-        .btn-primary:hover { background: #c5a028; transform: translateY(-2px); box-shadow: 0 8px 25px rgba(212,175,55,0.5); }
+        .btn-primary { background: var(--gold); color: var(--navy); box-shadow: 0 6px 20px rgba(245,195,41,0.4); }
+        .btn-primary:hover { background: #c5a028; transform: translateY(-2px); box-shadow: 0 8px 25px rgba(245,195,41,0.5); }
         .btn-secondary { background: transparent; color: white; border: 2px solid white; }
         .btn-secondary:hover { background: white; color: var(--navy); }
         .checklist { background: var(--light-gray); padding: 32px; border-radius: 12px; margin: 32px 0; }
@@ -193,11 +193,14 @@
   gtag('js', new Date());
   gtag('config', 'G-94B0E9VKL1');
 </script>
+  <link rel="icon" type="image/svg+xml" href="/dsg-gold-standard-icon.svg">
+  <meta name="theme-color" content="#F5C329">
+  <link rel="stylesheet" href="/gold-standard.css?v=20261220-2">
 </head>
-<body>
+<body data-dsg-page="article">
     <nav>
     <div class="nav-container">
-        <a href="index.html"><img src="logo.png" alt="DSG Exterior Cleaning" class="logo"></a>
+        <a href="index.html"><img src="/dsg-gold-standard.svg" alt="DSG Exterior Cleaning" class="logo"></a>
         <button class="mobile-menu-btn" aria-label="Menu" aria-expanded="false" type="button">
             <span></span><span></span><span></span>
         </button>
@@ -269,7 +272,7 @@
 
     <main class="container">
         <article class="blog-content">
-            <div class="featured-image">[Featured Image: Clean vs Clogged Gutters Comparison]</div>
+            
 
             <p><strong>Your gutters are one of the most underappreciated yet critical components of your home's defense system.</strong> They quietly channel thousands of gallons of water away from your foundation, siding, and landscaping every year. But when they fail? The damage can be catastrophic—and expensive.</p>
 
@@ -295,8 +298,8 @@
     <footer>
         <div class="footer-content">
             <div class="footer-section">
-                <img src="logo-fixed.png" alt="DSG Exterior Cleaning" class="footer-logo">
-                <p class="footer-tagline">Professional Care for Your Home</p>
+                <img src="/dsg-gold-standard-reverse.svg" alt="DSG Exterior Cleaning" class="footer-logo">
+                <p class="footer-tagline">Setting the Standard.</p>
                 <p class="footer-description">Serving Westchester, Putnam, and Dutchess Counties with expert exterior cleaning services.</p>
             </div>
             <div class="footer-section">
