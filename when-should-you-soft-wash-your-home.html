@@ -782,7 +782,7 @@
 </script>
   <link rel="icon" type="image/svg+xml" href="/dsg-gold-standard-icon.svg">
   <meta name="theme-color" content="#F5C329">
-  <link rel="stylesheet" href="/gold-standard-final.css">
+  <link rel="stylesheet" href="/gold-standard-final.css?v=20261222-qa">
 </head>
 <body data-dsg-page="article">
     <!-- Navigation -->
@@ -1188,6 +1188,9 @@
         document.addEventListener('DOMContentLoaded', function() {
             const menuBtn = document.querySelector('.mobile-menu-btn');
             const navLinks = document.querySelector('.nav-links');
+            const header = document.querySelector('nav');
+            const measureNav = () => document.documentElement.style.setProperty('--dsg-nav-height', header.offsetHeight + 'px');
+            if(header){measureNav(); if(typeof ResizeObserver !== 'undefined')new ResizeObserver(measureNav).observe(header); window.addEventListener('resize',measureNav);}
             
             if (menuBtn && navLinks) {
                 // Toggle menu on button click
@@ -1195,6 +1198,7 @@
                     e.stopPropagation();
                     navLinks.classList.toggle('active');
                     menuBtn.classList.toggle('active');
+                    menuBtn.setAttribute('aria-expanded', String(navLinks.classList.contains('active')));
                 });
                 
                 // Close menu when clicking outside
@@ -1203,7 +1207,7 @@
                         !navLinks.contains(e.target) && 
                         !menuBtn.contains(e.target)) {
                         navLinks.classList.remove('active');
-                        menuBtn.classList.remove('active');
+                        menuBtn.classList.remove('active'); menuBtn.setAttribute('aria-expanded','false');
                     }
                 });
                 
@@ -1211,6 +1215,7 @@
                 const menuLinks = navLinks.querySelectorAll('a');
                 menuLinks.forEach(link => {
                     link.addEventListener('click', function() {
+                        if (window.innerWidth < 768 && link.classList.contains('dropdown-toggle')) return;
                         navLinks.classList.remove('active');
                         menuBtn.classList.remove('active');
                     });
@@ -1222,7 +1227,7 @@
             
             dropdownToggles.forEach(toggle => {
                 toggle.addEventListener('click', function(e) {
-                    if (window.innerWidth <= 768) {
+                    if (window.innerWidth < 768) {
                         e.preventDefault();
                         const parent = this.closest('.nav-dropdown');
                         

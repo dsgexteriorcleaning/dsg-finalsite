@@ -586,7 +586,7 @@ src="https://www.facebook.com/tr?id=1064838422781154&ev=PageView&noscript=1"
     </script>
   <link rel="icon" type="image/svg+xml" href="/dsg-gold-standard-icon.svg">
   <meta name="theme-color" content="#F5C329">
-  <link rel="stylesheet" href="/gold-standard-final.css">
+  <link rel="stylesheet" href="/gold-standard-final.css?v=20261222-qa">
 </head>
 
 <body data-dsg-page="home" class="gold-standard-home">
@@ -1251,9 +1251,9 @@ src="https://www.facebook.com/tr?id=1064838422781154&ev=PageView&noscript=1"
         function render(){
             if(!visible.length) return;
             const perView=cpv();
-            const cardW=visible[0].offsetWidth+20;
+            const cardW=visible[0].getBoundingClientRect().width+(parseFloat(getComputedStyle(track).columnGap)||0);
             const maxIdx=Math.max(0,Math.ceil(visible.length/perView)-1);
-            idx=Math.min(idx,maxIdx);
+            idx=Math.max(0,Math.min(idx,maxIdx));
             const startIndex=Math.min(idx*perView,Math.max(0,visible.length-perView));
             track.style.transform=`translateX(-${startIndex*cardW}px)`;
             document.querySelectorAll('.carousel-dot').forEach((d,i)=>d.classList.toggle('active',i===idx));
@@ -1291,18 +1291,17 @@ src="https://www.facebook.com/tr?id=1064838422781154&ev=PageView&noscript=1"
                     const r=fresh.getBoundingClientRect();
                     let p=((x-r.left)/r.width)*100;
                     p=Math.max(2,Math.min(98,p));
-                    bw.style.width=p+'%';
+                    bw.style.clipPath='inset(0 '+(100-p)+'% 0 0)';
                     dv.style.left=p+'%';
                     hb.style.left=p+'%';
                     hb.style.transform='translate(-50%,-50%)';
                 }
 
-                fresh.addEventListener('mousedown',e=>{drag=true;setPos(e.clientX);e.preventDefault();});
-                fresh.addEventListener('touchstart',e=>{drag=true;setPos(e.touches[0].clientX);},{passive:true});
-                window.addEventListener('mouseup',()=>drag=false);
-                window.addEventListener('touchend',()=>drag=false);
-                window.addEventListener('mousemove',e=>{if(drag)setPos(e.clientX);});
-                window.addEventListener('touchmove',e=>{if(drag)setPos(e.touches[0].clientX);},{passive:true});
+                
+                fresh.addEventListener('pointerdown',e=>{fresh.setPointerCapture(e.pointerId);drag=true;setPos(e.clientX);});
+                fresh.addEventListener('pointerup',()=>drag=false);
+                fresh.addEventListener('pointercancel',()=>drag=false);
+                fresh.addEventListener('pointermove',e=>{if(drag)setPos(e.clientX);});
             });
         }
 

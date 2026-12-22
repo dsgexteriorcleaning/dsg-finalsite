@@ -255,6 +255,13 @@ document.addEventListener("DOMContentLoaded", () => {
   const navLinks = document.querySelector(".nav-links");
   const overlay = document.querySelector("#mobileOverlay");
   const isMobile = () => window.matchMedia("(max-width: 767px)").matches;
+  const navHeader = document.querySelector("nav");
+  const measureNav = () => {
+    if (navHeader) document.documentElement.style.setProperty("--dsg-nav-height", navHeader.offsetHeight + "px");
+  };
+  measureNav();
+  if (navHeader && typeof ResizeObserver !== "undefined") new ResizeObserver(measureNav).observe(navHeader);
+  window.addEventListener("resize", measureNav);
 
   function openMenu() {
     if (!navLinks || !mobileBtn || !overlay) return;
@@ -313,9 +320,18 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     if (menuPanel) {
-      menuPanel.addEventListener("click", (e) => {
-        if (isMobile()) e.stopPropagation();
-      });
+      if (!menuPanel.querySelector('a[href="' + toggle.getAttribute("href") + '"]')) {
+        const item = document.createElement("li");
+        const link = document.createElement("a");
+        link.href = toggle.getAttribute("href");
+        link.textContent = toggle.textContent.includes("Commercial") ? "All Commercial Services" : "All Residential Services";
+        item.appendChild(link);
+        menuPanel.prepend(item);
+      }
+      dropdown.addEventListener("focusin", () => { if (!isMobile()) toggle.setAttribute("aria-expanded", "true"); });
+      dropdown.addEventListener("focusout", (e) => { if (!isMobile() && !dropdown.contains(e.relatedTarget)) toggle.setAttribute("aria-expanded", "false"); });
+      dropdown.addEventListener("pointerenter", () => { if (!isMobile()) toggle.setAttribute("aria-expanded", "true"); });
+      dropdown.addEventListener("pointerleave", () => { if (!isMobile() && !dropdown.contains(document.activeElement)) toggle.setAttribute("aria-expanded", "false"); });
     }
   });
 
@@ -333,7 +349,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeMenu();
+    if (e.key === "Escape") { if (isMobile() && navLinks?.classList.contains("active")) { closeMenu(); mobileBtn?.focus(); } else if (!isMobile()) { document.activeElement?.blur(); } }
   });
 
   window.addEventListener("resize", () => {

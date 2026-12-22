@@ -8,3 +8,6 @@
   Cache-Control: no-cache, must-revalidate
 /premium-brand.css
   Cache-Control: no-cache, must-revalidate
+
+/gold-standard-final.css
+  Cache-Control: no-cache, must-revalidate

@@ -108,3 +108,45 @@ html.dsg-gold-standard nav .dropdown-menu > .dropdown-title {
 
 /* Keep the approved wordmark in the HTML authoritative even when legacy CSS is cached. */
 html.dsg-gold-standard nav img.logo, html.dsg-gold-standard footer img.footer-logo { content: normal !important; }
+
+
+/* Sitewide usability and responsive quality fixes, December 2026. */
+html.dsg-gold-standard {scroll-padding-top:calc(var(--dsg-nav-height,88px) + 12px)}
+html.dsg-gold-standard body {overflow-x:clip}
+html.dsg-gold-standard nav {position:sticky;top:0;z-index:4000;overflow:visible;isolation:isolate}
+html.dsg-gold-standard nav .dropdown-menu > li > a {padding:10px 12px 10px 28px!important;overflow-wrap:anywhere}
+html.dsg-gold-standard nav .dropdown-menu > li > a::before {left:12px}
+html.dsg-gold-standard .bundle-card-large {position:relative;min-width:0;display:flex;flex-direction:column}
+html.dsg-gold-standard .bundle-card-large.featured,html.dsg-gold-standard .bundle-card.featured {transform:none}
+html.dsg-gold-standard .bundle-card-large.featured::before {white-space:nowrap}
+html.dsg-gold-standard .bundle-card-large > a:last-child {margin-top:auto}
+html.dsg-gold-standard .service-card.highlighted h3 {color:inherit}
+html.dsg-gold-standard .ba-slider {background:#dfe5eb;aspect-ratio:4/3;height:auto!important}
+html.dsg-gold-standard .ba-slider .ba-before-wrap {width:100%!important;clip-path:inset(0 50% 0 0)}
+html.dsg-gold-standard .ba-slider .ba-before-wrap img,html.dsg-gold-standard .ba-slider .ba-after-img img {width:100%;height:100%;min-width:0;max-width:100%;object-fit:cover;object-position:center}
+html.dsg-gold-standard .gallery-project-photo {background:#dfe5eb;overflow:hidden}
+html.dsg-gold-standard .gallery-project-photo img {object-fit:contain!important;object-position:center}
+html.dsg-gold-standard :is(.article-content,.blog-content) img {max-width:100%;height:auto}
+@media(min-width:768px) {
+ html.dsg-gold-standard nav .nav-dropdown .dropdown-menu {top:100%;margin-top:0;max-height:calc(100dvh - var(--dsg-nav-height,88px) - 16px);overflow:auto;min-width:280px;max-width:min(360px,90vw)}
+ html.dsg-gold-standard nav .nav-dropdown .dropdown-menu::before {display:none}
+ html.dsg-gold-standard nav .nav-dropdown:focus-within .dropdown-menu {display:block;opacity:1;visibility:visible;pointer-events:auto;transition-delay:0s}
+}
+@media(max-width:767px) {
+ html.dsg-gold-standard {--dsg-nav-height:66px}
+ html.dsg-gold-standard nav .nav-links {top:var(--dsg-nav-height);width:min(340px,calc(100vw - 24px));height:calc(100dvh - var(--dsg-nav-height));max-height:calc(100dvh - var(--dsg-nav-height));padding:14px 16px calc(20px + env(safe-area-inset-bottom));overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;align-items:stretch}
+ html.dsg-gold-standard nav .nav-links:not(.active) {display:none}
+ html.dsg-gold-standard nav .nav-links.active {display:flex}
+ html.dsg-gold-standard nav .nav-links > li {margin:0;width:100%}
+ html.dsg-gold-standard nav .nav-dropdown .dropdown-menu {position:static;min-width:0;max-height:none;overflow:visible;margin:0;padding:4px 0 10px}
+ html.dsg-gold-standard nav .nav-dropdown.open .dropdown-menu,html.dsg-gold-standard nav .nav-dropdown.active .dropdown-menu {display:block!important}
+ html.dsg-gold-standard #mobileOverlay {top:var(--dsg-nav-height)}
+ html.dsg-gold-standard .bundle-card-large {padding:32px 22px}
+ html.dsg-gold-standard .gallery-project-photo {height:auto;aspect-ratio:4/3}
+}
+@media(max-width:600px) {
+ html.dsg-gold-standard :is(.features-grid,.services-grid,.bundles-grid,.reviews-grid,.counties-grid,.plans-grid,.care-paths,.footer-container) {grid-template-columns:minmax(0,1fr)}
+ html.dsg-gold-standard :is(.bundle-card-large,.bundle-card,.service-card,.plan-card,.review-card) {min-width:0;overflow-wrap:anywhere}
+}
+
+html.dsg-gold-standard .gallery-project-photo {aspect-ratio:4/3;height:auto!important}
