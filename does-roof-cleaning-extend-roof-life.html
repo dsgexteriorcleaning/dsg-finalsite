@@ -3,179 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="The science behind roof cleaning and how removing algae can add 5-7 years to your roof's lifespan. Learn what those black streaks really mean and why they're more than cosmetic.">
-    <meta name="keywords" content="roof cleaning, roof algae, extend roof life, black streaks on roof, roof maintenance, Hudson Valley">
-    <title>Does Roof Cleaning Really Extend Your Roof's Life? | DSG Exterior Cleaning</title>
+    <title>Does Roof Cleaning Extend Roof Life? What Homeowners Should Know | DSG Exterior Cleaning</title>
+    <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        :root {
-            --navy: #0C294B; --gold: #F5C329; --accent: #2563eb; --dark: #0f172a;
-            --gray: #475569; --light-gray: #f8fafc; --white: #ffffff;
-        }
-        body { font-family: 'Inter', -apple-system, sans-serif; color: var(--dark); line-height: 1.6; -webkit-font-smoothing: antialiased; }
-        
-        /* ============================================
-           NAVIGATION WITH DROPDOWN FIX
-           ============================================ */
-        nav { position: sticky; top: 0; background: rgba(255,255,255,0.98); backdrop-filter: blur(10px); border-bottom: 2px solid var(--gold); z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
-        .nav-container { max-width: 1400px; margin: 0 auto; padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; }
-        .logo { height: 60px; width: auto; }
-        .nav-links { display: none; gap: 32px; list-style: none; }
-        .nav-links li { list-style: none; }
-        .nav-links a { color: var(--navy); text-decoration: none; font-size: 15px; font-weight: 600; transition: color 0.2s; }
-        .nav-links a:hover { color: var(--gold); }
-        
-        /* Dropdown styles - FIXED */
-        .nav-dropdown { position: relative; }
-        .dropdown-toggle { display: flex; align-items: center; gap: 8px; cursor: pointer; }
-        .dropdown-caret { font-size: 12px; transition: transform 0.3s ease; }
-        
-        /* CRITICAL: Hide dropdown by default */
-        .dropdown-menu { display: none; list-style: none; }
-        
-        /* Desktop dropdown */
-        @media (min-width: 769px) {
-            .dropdown-menu {
-                position: absolute;
-                top: 100%;
-                left: 0;
-                background: white;
-                border-radius: 8px;
-                box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-                min-width: 260px;
-                padding: 0.75rem 0;
-                margin-top: 0.5rem;
-                z-index: 1000;
-            }
-            
-            .nav-dropdown:hover .dropdown-menu { display: block; }
-            .nav-dropdown:hover .dropdown-caret { transform: rotate(180deg); }
-            
-            .dropdown-menu li a {
-                display: block;
-                padding: 0.75rem 1.5rem;
-                color: #475569;
-                text-decoration: none;
-                transition: all 0.2s ease;
-            }
-            
-            .dropdown-menu li a:hover {
-                background: #eff6ff;
-                color: #3b82f6;
-            }
-            
-            .dropdown-title {
-                font-size: 11px;
-                font-weight: 700;
-                text-transform: uppercase;
-                color: #94a3b8;
-                padding: 0.5rem 1.5rem;
-                letter-spacing: 0.5px;
-            }
-            
-            .dropdown-divider {
-                height: 1px;
-                background: #e2e8f0;
-                margin: 0.5rem 0;
-            }
-        }
-        
-        .cta-btn { background: var(--gold); color: var(--navy); padding: 12px 24px; border-radius: 8px; font-size: 15px; font-weight: 700; text-decoration: none; transition: all 0.3s; box-shadow: 0 4px 12px rgba(245,195,41,0.3); }
-        .cta-btn:hover { background: #c5a028; transform: translateY(-2px); box-shadow: 0 6px 16px rgba(245,195,41,0.4); }
-        .mobile-menu-btn { display: none; background: none; border: none; cursor: pointer; padding: 8px; position: relative; z-index: 1001; flex-direction: column; align-items: center; justify-content: center; }
-        .mobile-menu-btn span { display: block; width: 28px; height: 3px; background: var(--navy); margin: 5px 0; transition: all 0.3s ease; border-radius: 2px; }
-        
-        .blog-hero { background: linear-gradient(135deg, var(--navy) 0%, #2d5a7b 100%); color: white; padding: 80px 20px 60px; text-align: center; position: relative; overflow: hidden; }
-        .blog-hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="rgba(245,195,41,0.1)" d="M0,96L48,112C96,128,192,160,288,165.3C384,171,480,149,576,128C672,107,768,85,864,90.7C960,96,1056,128,1152,133.3C1248,139,1344,117,1392,106.7L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>') bottom center no-repeat; background-size: cover; }
-        .blog-hero-content { max-width: 900px; margin: 0 auto; position: relative; z-index: 1; }
-        .blog-hero h1 { font-size: clamp(32px, 6vw, 48px); font-weight: 900; margin-bottom: 20px; letter-spacing: -1px; line-height: 1.2; }
-        .blog-meta { display: flex; justify-content: center; gap: 24px; margin-top: 24px; font-size: 14px; font-weight: 600; flex-wrap: wrap; }
-        .blog-meta-item { background: rgba(255,255,255,0.15); padding: 8px 16px; border-radius: 20px; backdrop-filter: blur(10px); display: flex; align-items: center; gap: 8px; }
-        .breadcrumbs { max-width: 1300px; margin: 0 auto; padding: 20px 20px 0; font-size: 13px; }
-        .breadcrumbs a { color: var(--accent); text-decoration: none; transition: color 0.2s; }
-        .breadcrumbs a:hover { color: var(--gold); }
-        .breadcrumbs span { color: var(--gray); margin: 0 8px; }
-        .container { max-width: 900px; margin: 0 auto; padding: 60px 20px; }
-        .blog-content { font-size: 17px; line-height: 1.8; color: var(--dark); }
-        .blog-content h2 { color: var(--navy); font-size: clamp(28px, 5vw, 38px); font-weight: 800; margin: 60px 0 24px; line-height: 1.3; }
-        .blog-content h3 { color: var(--navy); font-size: clamp(20px, 4vw, 26px); font-weight: 700; margin: 40px 0 16px; }
-        .blog-content p { margin-bottom: 20px; color: var(--gray); }
-        .blog-content ul, .blog-content ol { margin: 20px 0 20px 32px; color: var(--gray); }
-        .blog-content li { margin-bottom: 12px; }
-        .blog-content strong { color: var(--navy); font-weight: 700; }
-        .callout { background: var(--light-gray); border-left: 4px solid var(--accent); padding: 24px; margin: 32px 0; border-radius: 0 8px 8px 0; }
-        .callout-success { background: #ecfdf5; border-left-color: #10b981; }
-        .callout-warning { background: #fef3c7; border-left-color: var(--gold); }
-        .callout-danger { background: #fee2e2; border-left-color: #ef4444; }
-        .callout h4 { color: var(--navy); font-weight: 700; margin-bottom: 12px; font-size: 18px; }
-        .callout p { margin: 0; font-size: 15px; }
-        .featured-image { width: 100%; height: 400px; background: linear-gradient(135deg, var(--navy) 0%, #2d5a7b 100%); border-radius: 12px; margin: 32px 0; display: flex; align-items: center; justify-content: center; color: white; font-size: 18px; font-weight: 600; }
-        .comparison-table { width: 100%; border-collapse: collapse; margin: 32px 0; box-shadow: 0 4px 15px rgba(0,0,0,0.08); border-radius: 12px; overflow: hidden; }
-        .comparison-table th { background: var(--navy); color: white; padding: 16px; text-align: left; font-weight: 700; font-size: 15px; }
-        .comparison-table td { padding: 16px; border-bottom: 1px solid #e5e7eb; font-size: 15px; color: var(--gray); }
-        .comparison-table tr:last-child td { border-bottom: none; }
-        .comparison-table tr:nth-child(even) { background: var(--light-gray); }
-        .cta-section { background: linear-gradient(135deg, var(--navy) 0%, #2d5a7b 100%); color: white; padding: 48px 32px; margin: 48px 0; border-radius: 16px; text-align: center; box-shadow: 0 8px 25px rgba(0,0,0,0.12); }
-        .cta-section h3 { font-size: clamp(24px, 5vw, 32px); font-weight: 800; margin-bottom: 16px; color: white; }
-        .cta-section p { font-size: 17px; margin-bottom: 28px; opacity: 1; color: rgba(255, 255, 255, 0.95); }
-        .cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
-        .btn { display: inline-block; padding: 16px 32px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 16px; transition: all 0.3s; cursor: pointer; border: none; }
-        .btn-primary { background: var(--gold); color: var(--navy); box-shadow: 0 6px 20px rgba(245,195,41,0.4); }
-        .btn-primary:hover { background: #c5a028; transform: translateY(-2px); box-shadow: 0 8px 25px rgba(245,195,41,0.5); }
-        .btn-secondary { background: transparent; color: white; border: 2px solid white; }
-        .btn-secondary:hover { background: white; color: var(--navy); }
-        .checklist { background: var(--light-gray); padding: 32px; border-radius: 12px; margin: 32px 0; }
-        .checklist h4 { color: var(--navy); font-size: 20px; font-weight: 700; margin-bottom: 20px; }
-        .checklist ul { list-style: none; margin: 0; padding: 0; }
-        .checklist li { padding: 12px 0 12px 36px; position: relative; color: var(--gray); font-size: 15px; }
-        .checklist li:before { content: "✓"; position: absolute; left: 0; color: #10b981; font-weight: bold; font-size: 20px; }
-        footer { background: var(--dark); color: white; padding: 60px 20px 30px; }
-        .footer-content { max-width: 1300px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; margin-bottom: 40px; }
-        .footer-logo { height: 80px; margin-bottom: 16px; }
-        .footer-tagline { font-size: 16px; font-weight: 600; color: var(--gold); margin-bottom: 8px; }
-        .footer-description { font-size: 14px; color: rgba(255,255,255,0.7); line-height: 1.6; }
-        .footer-section h4 { font-size: 16px; font-weight: 700; margin-bottom: 16px; color: var(--gold); }
-        .footer-section ul { list-style: none; }
-        .footer-section ul li { margin-bottom: 10px; }
-        .footer-section ul li a { color: rgba(255,255,255,0.7); text-decoration: none; font-size: 14px; transition: color 0.2s; }
-        .footer-section ul li a:hover { color: var(--gold); }
-        .footer-section p { color: rgba(255,255,255,0.7); font-size: 14px; margin-bottom: 8px; }
-        .footer-bottom { max-width: 1300px; margin: 0 auto; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); text-align: center; font-size: 13px; color: rgba(255,255,255,0.6); }
-        
-        /* Responsive */
-        @media (min-width: 768px) {
-            .nav-links { display: flex !important; position: static; height: auto; width: auto; flex-direction: row; gap: 32px; padding: 0; box-shadow: none; overflow: visible; }
-            .mobile-menu-btn { display: none !important; }
-        }
-        @media (max-width: 767px) {
-            .mobile-menu-btn { display: flex !important; }
-            .nav-container { flex-wrap: nowrap; gap: 12px; }
-            .nav-links { position: fixed; top: 0; left: -100%; width: 280px; height: 100dvh; background: white; flex-direction: column; padding: 80px 30px 30px; box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2); transition: left 0.3s ease; overflow-y: auto; z-index: 1000; }
-            .nav-links.active { left: 0; display: flex; }
-            .nav-links li { margin: 0 0 20px 0; list-style: none; width: 100%; }
-            .nav-links li a { font-size: 18px; padding: 12px 0; display: block; }
-            
-            /* Mobile dropdown */
-            .nav-dropdown { width: 100%; }
-            .dropdown-toggle { width: 100%; padding: 12px 0; display: flex; justify-content: space-between; cursor: pointer; }
-            .dropdown-menu { background: #f8fafc; margin: 10px 0; padding: 10px 0; border-radius: 8px; }
-            .nav-dropdown.active .dropdown-menu { display: block; }
-            .nav-dropdown.active .dropdown-caret { transform: rotate(180deg); }
-            .dropdown-menu li a { padding: 8px 16px !important; font-size: 15px !important; }
-            .dropdown-title { font-size: 11px; font-weight: 700; text-transform: uppercase; color: #94a3b8; padding: 8px 16px; letter-spacing: 0.5px; }
-            .dropdown-divider { height: 1px; background: #e2e8f0; margin: 8px 16px; }
-            
-            .cta-btn { font-size: 14px; padding: 10px 20px; }
-            .blog-hero { padding: 60px 20px 40px; }
-            .blog-hero h1 { font-size: 28px; }
-            .blog-content { font-size: 16px; }
-            .cta-buttons { flex-direction: column; }
-            .btn { width: 100%; max-width: 420px; }
-        }
-    </style>
     <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-94B0E9VKL1"></script>
 <script>
@@ -187,8 +18,10 @@
   <link rel="icon" type="image/svg+xml" href="/dsg-gold-standard-icon.svg">
   <meta name="theme-color" content="#F5C329">
   <link rel="stylesheet" href="/gold-standard-final.css?v=20261222-qa">
-</head>
-<body data-dsg-page="article">
+<meta name="description" content="Learn the difference between asphalt roof algae and moss, why pressure washing shingles is not appropriate, and when to request a professional roof assessment."><link rel="canonical" href="https://dsgclean.com/does-roof-cleaning-extend-roof-life"><meta property="og:title" content="Does Roof Cleaning Extend Roof Life? What Homeowners Should Know"><meta property="og:description" content="Learn the difference between asphalt roof algae and moss, why pressure washing shingles is not appropriate, and when to request a professional roof assessment."><meta property="og:type" content="article"><meta property="og:url" content="https://dsgclean.com/does-roof-cleaning-extend-roof-life"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Does Roof Cleaning Extend Roof Life? What Homeowners Should Know","description":"Learn the difference between asphalt roof algae and moss, why pressure washing shingles is not appropriate, and when to request a professional roof assessment.","mainEntityOfPage":"https://dsgclean.com/does-roof-cleaning-extend-roof-life","dateModified":"2026-12-27","author":{"@type":"Organization","name":"DSG Exterior Cleaning LLC","url":"https://dsgclean.com/about"},"publisher":{"@type":"Organization","name":"DSG Exterior Cleaning LLC","logo":{"@type":"ImageObject","url":"https://dsgclean.com/dsg-twin-speed.svg"}}}</script><style>
+.dsg-resource-hero{background:#0c294b;color:#fff;padding:54px 22px;text-align:center}.dsg-resource-hero h1{font-size:clamp(30px,4.7vw,49px);line-height:1.15;color:white;margin:0 auto 16px;max-width:960px}.dsg-resource-hero p{color:white;font-size:clamp(16px,2vw,19px);max-width:760px;margin:0 auto 22px;line-height:1.65}.dsg-resource-kicker{color:#f5c329;font-size:14px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;margin:0 0 10px}.dsg-resource-wrap{max-width:1120px;margin:auto;padding:clamp(24px,4vw,48px) 20px;color:#0c294b}.dsg-resource-wrap h2{font-size:clamp(24px,3vw,34px);line-height:1.2;margin:0 0 14px}.dsg-resource-wrap p{line-height:1.7}.dsg-resource-button{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;background:#f5c329;color:#0c294b!important;border-radius:8px;text-decoration:none;font-weight:800;line-height:1.35;max-width:100%;text-align:center}.dsg-resource-button:hover,.dsg-resource-button:focus{background:#ffda69;color:#0c294b!important}.dsg-resource-secondary{display:inline-block;color:#0c294b!important;text-decoration:underline;font-weight:700;margin:10px}.dsg-resource-cta{background:#fdf3cc;color:#0c294b;padding:clamp(22px,4vw,36px);border:1px solid #f5c329;border-radius:14px;text-align:center;margin:28px 0}.dsg-resource-cta h2{font-size:clamp(22px,3vw,30px);color:#0c294b;margin:0 0 8px}.dsg-resource-cta p{max-width:670px;margin:0 auto 18px}.dsg-resource-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:22px;margin:24px 0 40px}.dsg-resource-card{border:1px solid #d8dee5;border-radius:14px;background:white;overflow:hidden;min-width:0;display:flex;flex-direction:column;box-shadow:0 5px 20px #0c294b0b}.dsg-resource-card-top{border-top:5px solid #f5c329;padding:18px 22px;background:#0c294b;color:white;font-size:15px;font-weight:800}.dsg-resource-card-body{padding:22px;display:flex;flex:1;flex-direction:column;gap:12px}.dsg-resource-card h2{font-size:22px;margin:0;line-height:1.3}.dsg-resource-card a{color:#0c294b!important}.dsg-resource-card p{margin:0;color:#46566a;font-size:15px}.dsg-resource-link{font-weight:800;text-decoration:underline;margin-top:auto}.dsg-resource-card img{width:100%;height:190px;object-fit:cover;display:block}.dsg-guide{max-width:840px;margin:auto;padding:26px 20px 48px;color:#0c294b}.dsg-guide h2{font-size:clamp(23px,3vw,30px);line-height:1.25;color:#0c294b;margin:30px 0 12px}.dsg-guide p,.dsg-guide li{font-size:17px;line-height:1.75;color:#304459}.dsg-guide p{margin:0 0 17px}.dsg-guide ul{padding-left:24px;margin:0 0 18px}.dsg-guide li{margin:7px 0}.dsg-guide a:not(.dsg-resource-button){color:#0c294b;text-decoration:underline;font-weight:700}.dsg-guide-meta{font-size:14px!important;color:#637185!important;margin-bottom:14px!important}.dsg-guide-table{overflow-x:auto;margin:12px 0 18px}.dsg-guide-table table{width:100%;border-collapse:collapse;font-size:15px;text-align:left;min-width:290px}.dsg-guide-table th{background:#0c294b;color:#fff}.dsg-guide-table th,.dsg-guide-table td{padding:11px 15px;border:1px solid #d8dee5;vertical-align:top}.dsg-guide-table tr:nth-child(even){background:#f4f6f8}.dsg-guide-photos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0 6px}.dsg-guide-photos figure{margin:0;min-width:0}.dsg-guide-photos img{width:100%;display:block;border-radius:8px;aspect-ratio:3/4;object-fit:cover}.dsg-guide-photos figcaption,.dsg-photo-caption{text-align:center;font-size:14px!important;font-weight:700}.dsg-related{border-top:1px solid #d8dee5;margin-top:36px;padding-top:12px}.dsg-related ul{display:grid;gap:8px}.dsg-resource-card a:focus-visible,.dsg-resource-button:focus-visible{outline:3px solid #0c294b;outline-offset:3px}@media(max-width:520px){.dsg-resource-hero{padding:36px 16px}.dsg-resource-wrap,.dsg-guide{padding-left:16px;padding-right:16px}.dsg-resource-button{width:100%}.dsg-guide-table th,.dsg-guide-table td{padding:10px}.dsg-resource-card img{height:175px}}
+</style></head>
+<body data-dsg-page="information">
     <nav>
     <div class="nav-container">
         <a href="index.html"><img src="/dsg-twin-speed.svg" alt="DSG Exterior Cleaning" class="logo"></a>
@@ -198,23 +31,31 @@
         <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
             <li class="nav-dropdown">
-                <a href="services.html" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">Services <span class="dropdown-caret">▾</span></a>
+                <a href="services.html" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+                    Services <span class="dropdown-caret">▾</span>
+                </a>
+
                 <ul class="dropdown-menu" aria-label="Services menu">
                     <li class="dropdown-title">By Service</li>
+
                     <li><a href="services.html#house-soft-wash">House Soft Wash</a></li>
                     <li><a href="services.html#roof-soft-wash">Roof Soft Wash</a></li>
                     <li><a href="services.html#gutter-cleaning">Gutter Cleaning</a></li>
                     <li><a href="services.html#flatwork">Driveway & Flatwork</a></li>
                     <li><a href="services.html#deck-patio-fence">Deck • Patio • Fence</a></li>
                         <li><a href="window-cleaning.html" style="font-weight:700;color:var(--gold)">Window Cleaning ✨ New</a></li>
+
                     <li class="dropdown-divider"></li>
                     <li class="dropdown-title">Local Service Pages</li>
+
                     <li><a href="house-washing-dutchess-county.html">House Washing — Dutchess</a></li>
                     <li><a href="house-washing-putnam-county.html">House Washing — Putnam</a></li>
                     <li><a href="house-washing-westchester-county.html">House Washing — Westchester</a></li>
+
                     <li><a href="roof-cleaning-dutchess-county.html">Roof Cleaning — Dutchess</a></li>
                     <li><a href="roof-cleaning-putnam-county.html">Roof Cleaning — Putnam</a></li>
                     <li><a href="roof-cleaning-westchester-county.html">Roof Cleaning — Westchester</a></li>
+
                     <li><a href="gutter-cleaning-dutchess-county.html">Gutter Cleaning — Dutchess</a></li>
                     <li><a href="gutter-cleaning-putnam-county.html">Gutter Cleaning — Putnam</a></li>
                     <li><a href="gutter-cleaning-westchester-county.html">Gutter Cleaning — Westchester</a></li>
@@ -240,330 +81,47 @@
         </ul>
         <a href="quote.html" class="cta-btn">Get Free Quote</a>
     </div>
+
     <div class="mobile-overlay" id="mobileOverlay"></div>
-</nav>
-
-    <div class="breadcrumbs">
-        <a href="index.html">Home</a><span>›</span>
-        <a href="blog.html">Blog</a><span>›</span>
-        <span>Does Roof Cleaning Really Extend Your Roof's Life?</span>
-    </div>
-
-    <section class="blog-hero">
-        <div class="blog-hero-content">
-            <h1>Does Roof Cleaning Really Extend Your Roof's Life?</h1>
-            <div class="blog-meta">
-                <div class="blog-meta-item"><span>📅</span><span>March 1, 2025</span></div>
-                <div class="blog-meta-item"><span>⏱️</span><span>9 min read</span></div>
-                <div class="blog-meta-item"><span>👤</span><span>DSG Exterior Cleaning</span></div>
-            </div>
-        </div>
-    </section>
-
-    <main class="container">
-        <article class="blog-content">
-            
-
-            <p><strong>You've probably noticed them:</strong> dark black or green streaks running down your asphalt shingle roof. Maybe a neighbor mentioned them, or you spotted them while raking leaves. Your first thought might be, "That's ugly, but it's just cosmetic, right?"</p>
-
-            <p><strong>Wrong.</strong> Those black streaks aren't just an eyesore—they're slowly destroying your roof. And the financial impact is staggering.</p>
-
-            <p>According to roofing industry studies, <strong>algae and moss growth can reduce your roof's lifespan by 25-40%</strong>. That means a roof that should last 25 years might fail at 15-18 years, costing you <strong>$8,000-$15,000+ in premature replacement.</strong></p>
-
-            <p>But here's the good news: <strong>professional roof cleaning can add 5-7 years to your roof's life</strong>, paying for itself many times over. Let's dive into the science behind those streaks and why roof cleaning is one of the best investments you can make in your home.</p>
-
-            <h2>What Are Those Black Streaks on Your Roof?</h2>
-
-            <h3>Meet Gloeocapsa Magma: The Roof-Destroying Algae</h3>
-
-            <p>Those dark streaks staining your roof aren't dirt or pollution—they're a living organism called <strong>Gloeocapsa magma</strong>, a type of blue-green algae (cyanobacteria).</p>
-
-            <p><strong>How it spreads:</strong></p>
-            <ul>
-                <li>Airborne spores land on your roof (carried by wind, birds, and animals)</li>
-                <li>The algae feeds on the limestone filler in asphalt shingles</li>
-                <li>As it grows, it creates a dark protective coating to shield itself from UV rays</li>
-                <li>This dark coating is what you see as black streaks</li>
-                <li>The algae retains moisture, creating ideal conditions for more growth</li>
-            </ul>
-
-            <p><strong>Why it's so common in the Hudson Valley:</strong> Our humid climate with warm summers and regular rainfall creates perfect conditions for algae growth. Studies show that <strong>over 80% of homes in the Northeast</strong> have some degree of roof algae staining.</p>
-
-            <h3>The Difference Between Algae, Moss, and Lichen</h3>
-
-            <p>Not all roof growth is the same. Understanding the difference helps you address the right problem:</p>
-
-            <table class="comparison-table">
-                <thead>
-                    <tr>
-                        <th>Type</th>
-                        <th>Appearance</th>
-                        <th>Damage Level</th>
-                        <th>Growth Pattern</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>Algae (Gloeocapsa magma)</strong></td>
-                        <td>Dark black/green streaks, flat against shingles</td>
-                        <td>MODERATE - Retains moisture, accelerates deterioration</td>
-                        <td>Starts on north/shaded slopes, spreads across roof</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Moss</strong></td>
-                        <td>Thick green carpet, 3D growth, spongy texture</td>
-                        <td>HIGH - Lifts shingles, traps water, causes rot</td>
-                        <td>Grows in heavy shade, especially under trees</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Lichen</strong></td>
-                        <td>Crusty patches, gray/green/orange, firmly attached</td>
-                        <td>HIGH - Roots penetrate shingles, very difficult to remove</td>
-                        <td>Slow-growing, prefers exposed sunny areas</td>
-                    </tr>
-                </tbody>
-            </table>
-
-            <h2>How Algae Actually Damages Your Roof</h2>
-
-            <p>Here's the science behind why those "cosmetic" stains are actually structural problems:</p>
-
-            <h3>1. Heat Absorption & Accelerated Aging</h3>
-
-            <p><strong>The Dark Surface Problem:</strong> Algae creates a dark coating that absorbs significantly more heat than clean shingles.</p>
-
-            <p><strong>Research findings:</strong></p>
-            <ul>
-                <li>Clean white/light shingles reflect 20-30% of sunlight</li>
-                <li>Algae-covered shingles reflect only 5-10% (absorbing 90-95%!)</li>
-                <li>This increases roof surface temperatures by <strong>10-25°F</strong></li>
-                <li>Higher temps accelerate asphalt oxidation and granule loss</li>
-            </ul>
-
-            <p><strong>Result:</strong> Your shingles age faster, becoming brittle and losing their protective granules years earlier than they should.</p>
-
-            <h3>2. Moisture Retention & Freeze-Thaw Damage</h3>
-
-            <p><strong>The Moisture Trap:</strong> Algae holds water against your shingles like a sponge.</p>
-
-            <p><strong>Why this matters:</strong></p>
-            <ul>
-                <li>Constant moisture prevents proper drying, keeping shingles perpetually damp</li>
-                <li>In Hudson Valley winters, this trapped moisture freezes and expands</li>
-                <li>Repeated freeze-thaw cycles crack and separate shingle layers</li>
-                <li>Water seeps under shingles, damaging underlayment and roof deck</li>
-            </ul>
-
-            <div class="callout callout-danger">
-                <h4>⚠️ The Freeze-Thaw Multiplier Effect</h4>
-                <p>The Hudson Valley experiences 30-40 freeze-thaw cycles per winter. Each cycle expands trapped moisture by 9%, creating micro-cracks in shingles. Over 5-10 winters, this cumulative damage shortens roof life by 5-10 years.</p>
-            </div>
-
-            <h3>3. Chemical Decomposition</h3>
-
-            <p><strong>The Eating Process:</strong> Gloeocapsa magma literally consumes your shingles.</p>
-
-            <p>The algae feeds on limestone filler (calcium carbonate) used in asphalt shingle manufacturing. As it metabolizes this material:</p>
-            <ul>
-                <li>Shingle integrity weakens</li>
-                <li>Protective granules loosen and wash away</li>
-                <li>The asphalt layer becomes exposed to UV damage</li>
-                <li>Shingles become brittle and prone to cracking</li>
-            </ul>
-
-            <h2>The Financial Case for Roof Cleaning</h2>
-
-            <p>Let's break down the numbers to show why roof cleaning is an investment, not an expense.</p>
-
-            <h3>Cost Comparison: Cleaning vs. Early Replacement</h3>
-
-            <table class="comparison-table">
-                <thead>
-                    <tr>
-                        <th>Scenario</th>
-                        <th>Cost</th>
-                        <th>Roof Lifespan</th>
-                        <th>Total 25-Year Cost</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>No Cleaning (Algae grows unchecked)</strong></td>
-                        <td>$0 maintenance</td>
-                        <td>15-18 years</td>
-                        <td>$20,000-$30,000 (2 roof replacements)</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Regular Cleaning (Every 3-5 years)</strong></td>
-                        <td>$400-600 per cleaning</td>
-                        <td>25+ years</td>
-                        <td>$12,000-$16,000 (1 roof + cleanings)</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Savings with Cleaning</strong></td>
-                        <td>—</td>
-                        <td>+7-10 years</td>
-                        <td><strong>$8,000-$14,000 SAVED</strong></td>
-                    </tr>
-                </tbody>
-            </table>
-
-            <p><strong>Return on Investment:</strong> Spending $2,000-3,000 on roof cleaning over 25 years saves you $8,000-$14,000 in premature replacement costs. <strong>That's a 400-700% ROI.</strong></p>
-
-            <h2>When Should You Clean Your Roof?</h2>
-
-            <h3>Visible Signs It's Time</h3>
-
-            <div class="checklist">
-                <h4>Clean Your Roof If You See:</h4>
-                <ul>
-                    <li><strong>Black or dark green streaks</strong> on shingles (algae)</li>
-                    <li><strong>Thick green moss growth</strong> (especially in shade)</li>
-                    <li><strong>Crusty gray/orange patches</strong> (lichen)</li>
-                    <li><strong>Loss of granules</strong> (bare spots showing black asphalt)</li>
-                    <li><strong>Roof discoloration</strong> that wasn't there when roof was new</li>
-                    <li><strong>Growth concentrated on north-facing slopes</strong> (less sun exposure)</li>
-                </ul>
-            </div>
-
-            <h3>Preventive Cleaning Schedule</h3>
-
-            <p><strong>Recommended frequency:</strong></p>
-            <ul>
-                <li><strong>First cleaning:</strong> As soon as you notice any algae streaks (don't wait)</li>
-                <li><strong>Ongoing maintenance:</strong> Every 3-5 years in Hudson Valley climate</li>
-                <li><strong>High-risk properties:</strong> Every 2-3 years if you have heavy tree coverage or have had moss issues</li>
-            </ul>
-
-            <div class="cta-section">
-                <h3>Protect Your Roof Investment Today</h3>
-                <p>Don't let algae cut your roof's lifespan short. DSG Exterior Cleaning uses safe, effective soft washing methods to restore your roof and add years to its life.</p>
-                <div class="cta-buttons">
-                    <a href="quote.html" class="btn btn-primary">Get Free Roof Cleaning Quote</a>
-                    <a href="tel:845-208-9557" class="btn btn-secondary">Call (845) 208-9557</a>
-                </div>
-                <p style="margin-top: 24px; font-size: 14px; opacity: 0.9;">Serving Westchester, Putnam & Dutchess Counties | Licensed & Insured</p>
-            </div>
-
-            <h2>Frequently Asked Questions</h2>
-
-            <h3>Will roof cleaning damage my shingles?</h3>
-            <p>Professional soft washing will NOT damage shingles. It's specifically designed for delicate surfaces. However, pressure washing WILL damage shingles by stripping granules and breaking seals. Always verify your contractor uses soft wash methods.</p>
-
-            <h3>How long does a roof cleaning last?</h3>
-            <p>Professional soft washing typically provides 3-5 years of protection. Results last longer on roofs with less shade and proper attic ventilation.</p>
-
-            <h3>Can I just paint over the stains?</h3>
-            <p>No. Painting over algae doesn't kill it—it continues growing under the paint, causing more damage. Plus, most roof coatings void manufacturer warranties. Always remove growth before considering any coating.</p>
-
-            <h3>Will cleaning my roof void the warranty?</h3>
-            <p>No, if done correctly. Soft washing with appropriate chemicals (typically sodium hypochlorite at proper concentrations) is approved by most manufacturers. Pressure washing or harsh chemicals may void warranties. Always hire professionals who understand warranty requirements.</p>
-
-            <h3>Is roof cleaning safe for plants?</h3>
-            <p>Yes, when done properly. Professional cleaners pre-wet plants, use plant-safe surfactants, and thoroughly rinse vegetation. The diluted solution used for cleaning breaks down quickly and won't harm landscaping when proper protocols are followed.</p>
-
-            <h3>My roof is only 5 years old. Can it already have algae?</h3>
-            <p>Absolutely. Algae can appear within 1-3 years of a new roof installation, especially in humid climates like the Hudson Valley. Age doesn't prevent algae—moisture and shade do. Clean early to prevent long-term damage.</p>
-
-        </article>
-    </main>
-
-    <footer>
-        <div class="footer-content">
+</nav><main><header class="dsg-resource-hero"><div class="dsg-resource-kicker">Roof care</div><h1>Does Roof Cleaning Extend Roof Life? What Homeowners Should Know</h1><p>Dark streaks on shingles can be frustrating, but cleaning is not a promise of extra years of roof life. Different types of growth have different effects. A careful assessment helps determine whether cleaning, repairs or no treatment is the right next step.</p><a class="dsg-resource-button" href="/plans" data-blog-cta="hero_plan">Compare exterior and gutter maintenance</a></header><article class="dsg-guide"><p class="dsg-guide-meta"><a href="/blog">All maintenance guides</a> · DSG Exterior Cleaning · Updated December 27, 2026</p><h2>Algae and moss are not the same thing</h2><p>The Asphalt Roofing Manufacturers Association (ARMA) notes that there is no scientific evidence that algae damages asphalt shingles, though discoloration affects appearance and may affect reflective roofs. Moss is different: substantial growth can lift shingle edges and interfere with roof performance. <a href="https://www.asphaltroofing.org/algae-moss-prevention-cleaning-asphalt-roofing-systems/" target="_blank" rel="noopener">See ARMA's technical guidance</a>.</p><h2>What can professional roof cleaning do?</h2><p>Suitable cleaning can lighten algae staining and address organic growth; results and timing vary by roof type, condition and exposure. It does not restore damaged shingles, replace a roof inspection or resolve leaks. No contractor should guarantee a specific extension of roof life without supporting evidence.</p><h2>Which cleaning method is appropriate?</h2><p>ARMA advises against high-pressure washing of asphalt shingles. A qualified provider should identify the roofing material, follow the manufacturer’s instructions, assess safe access and protect surrounding areas. Roof work carries fall risks; do not climb on the roof to remove growth yourself.</p><h2>When should you ask for an evaluation?</h2><ul><li>Dark streaks appear and you want to improve the roof's appearance.</li><li>You notice substantial moss or debris.</li><li>Shingles are curled, missing or otherwise visibly damaged: consult a roofing professional first.</li><li>You are planning seasonal exterior maintenance and want to assess which services are appropriate.</li></ul><p>Cleaning frequency depends on the material, growth and conditions; a fixed every-three-years rule is not appropriate for every roof. DSG can quote suitable roof soft washing separately after reviewing the property. See <a href="/roof-cleaning-dutchess-county">Dutchess roof cleaning</a>, <a href="/roof-cleaning-putnam-county">Putnam roof cleaning</a> and <a href="/roof-cleaning-westchester-county">Westchester roof cleaning</a>.</p><h2>Keep the rest of your exterior on a schedule</h2><p>Gutters, windows and siding also need attention. A maintenance plan helps coordinate these services without treating roof washing as a mandatory annual service. Our Gold Standard home plans include window cleaning and an agreed exterior wash; roof cleaning is quoted separately, when appropriate. <a href="/plans" data-blog-cta="plan_detail">See the maintenance plan scope</a>.</p><div class="dsg-resource-cta"><h2>Plan ahead with DSG Gold Standard</h2><p>Tell us about your home and preferred services. We’ll recommend the appropriate scope, schedule and pricing. No obligation to enroll.</p><a class="dsg-resource-button" href="/maintenance-quote" data-blog-cta="quote">Request a free maintenance quote</a><a class="dsg-resource-secondary" href="/plans" data-blog-cta="compare">Compare plans &amp; pricing</a></div><section class="dsg-related"><h2>Related maintenance guides</h2><ul><li><a href="/complete-guide-to-gutter-maintenance">How Often Should You Clean Your Gutters? A Hudson Valley Guide</a></li><li><a href="/when-should-you-soft-wash-your-home">When Should You Soft Wash Your Home in the Hudson Valley?</a></li><li><a href="/hudson-valley-exterior-maintenance-checklist">The Hudson Valley Home Exterior Maintenance Checklist</a></li><li><a href="/how-often-should-you-clean-exterior-windows">How Often Should You Clean Exterior Windows in the Hudson Valley?</a></li></ul></section></article></main><footer>
+        <div class="footer-container">
             <div class="footer-section">
                 <img src="/dsg-twin-speed-reverse.svg" alt="DSG Exterior Cleaning" class="footer-logo">
                 <p class="footer-tagline">Setting the Standard</p>
-                <p class="footer-description">Serving Westchester, Putnam, and Dutchess Counties with professional exterior cleaning and planned maintenance.</p>
+                <p class="footer-description">Serving Westchester, Putnam, Dutchess, Ulster, Orange and Rockland Counties, and the Bronx with professional exterior cleaning and planned maintenance.</p>
             </div>
             <div class="footer-section">
-                <h4>Services</h4>
+                <h3>Services</h3>
                 <ul>
                     <li><a href="services.html">All Services</a></li>
                     <li><a href="plans.html">Plans</a></li>
                 </ul>
             </div>
             <div class="footer-section">
-                <h4>Company</h4>
+                <h3>Company</h3>
                 <ul>
                     <li><a href="https://dsgclean.com/submitreview" target="_blank">Leave a Google Review ⭐</a></li><li><a href="quote.html">Get Quote</a></li>
                     <li><a href="reviews.html">Reviews</a></li>
                     <li><a href="blog.html">Blog</a></li>
                     <li><a href="veterans.html">Veterans</a></li>
+                    <li><a href="about.html">About</a></li>
                 </ul>
             </div>
             <div class="footer-section">
-                <h4>Contact</h4>
-                <p>📞 (845) 208-9557</p>
-                <p>📧 <a href="mailto:info@dsgexterior.com" style="color: rgba(255,255,255,0.7);">info@dsgexterior.com</a></p>
-                <p>📍 Hopewell Junction, NY</p>
-                <p>Mon-Fri: 8am-6pm</p>
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="tel:+18452089557">(845) 208-9557</a></li>
+                    <li><a href="mailto:info@dsgclean.com">info@dsgclean.com</a></li>
+                    <li>Hopewell Junction, NY</li>
+                    <li>Mon-Fri: 8am-6pm</li>
+                </ul>
             </div>
         </div>
         <div class="footer-bottom">
             <p>&copy; 2026 DSG Exterior Cleaning LLC. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // Mobile menu toggle
-            const menuBtn = document.querySelector('.mobile-menu-btn');
-            const navLinks = document.querySelector('.nav-links');
-            const header = document.querySelector('nav');
-            const measureNav = () => document.documentElement.style.setProperty('--dsg-nav-height', header.offsetHeight + 'px');
-            if(header){measureNav(); if(typeof ResizeObserver !== 'undefined')new ResizeObserver(measureNav).observe(header); window.addEventListener('resize',measureNav);}
-            
-            if (menuBtn && navLinks) {
-                menuBtn.addEventListener('click', function(e) {
-                    e.stopPropagation();
-                    navLinks.classList.toggle('active');
-                    menuBtn.classList.toggle('active');
-                    menuBtn.setAttribute('aria-expanded', String(navLinks.classList.contains('active')));
-                });
-                
-                // Close menu when clicking outside
-                document.addEventListener('click', function(e) {
-                    if (navLinks.classList.contains('active') && 
-                        !navLinks.contains(e.target) && 
-                        !menuBtn.contains(e.target)) {
-                        navLinks.classList.remove('active');
-                        menuBtn.classList.remove('active'); menuBtn.setAttribute('aria-expanded','false');
-                    }
-                });
-                
-                // Close menu when clicking a link
-                const menuLinks = navLinks.querySelectorAll('a');
-                menuLinks.forEach(link => {
-                    link.addEventListener('click', function() {
-                        if (window.innerWidth < 768 && link.classList.contains('dropdown-toggle')) return;
-                        navLinks.classList.remove('active');
-                        menuBtn.classList.remove('active');
-                    });
-                });
-            }
-            
-            // Dropdown toggle on mobile
-            const dropdownToggles = document.querySelectorAll('.dropdown-toggle');
-            
-            dropdownToggles.forEach(toggle => {
-                toggle.addEventListener('click', function(e) {
-                    if (window.innerWidth < 768) {
-                        e.preventDefault();
-                        const parent = this.closest('.nav-dropdown');
-                        
-                        // Close other dropdowns
-                        document.querySelectorAll('.nav-dropdown').forEach(dropdown => {
-                            if (dropdown !== parent) {
-                                dropdown.classList.remove('active');
-                            }
-                        });
-                        
-                        // Toggle this dropdown
-                        parent.classList.toggle('active');
-                    }
-                });
-            });
-        });
-    </script>
-</body>
+                <p class="footer-tagline">Setting the Standard</p>
+            </div>
+            </footer>
+<script src="main.js" defer></script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest('a[data-blog-cta]');if(!a||typeof gtag!=='function')return;gtag('event','blog_maintenance_click',{article_slug:location.pathname.replace(/^\/|\/$/g,''),cta_position:a.dataset.blogCta,destination:new URL(a.href,location.href).pathname});});</script></body>
 </html>
