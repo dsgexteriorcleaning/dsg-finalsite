@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://dsgclean.com/about</loc></url>
-<url><loc>https://dsgclean.com/blog</loc></url>
+<url><loc>https://dsgclean.com/blog</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://dsgclean.com/christmas-light-installation</loc></url>
 <url><loc>https://dsgclean.com/commercial-property-managers</loc></url>
 <url><loc>https://dsgclean.com/commercial-quote</loc></url>
 <url><loc>https://dsgclean.com/commercial-restaurants</loc></url>
 <url><loc>https://dsgclean.com/commercial-retail-office</loc></url>
 <url><loc>https://dsgclean.com/commercial</loc></url>
-<url><loc>https://dsgclean.com/complete-guide-to-gutter-maintenance</loc></url>
-<url><loc>https://dsgclean.com/does-roof-cleaning-extend-roof-life</loc></url>
+<url><loc>https://dsgclean.com/complete-guide-to-gutter-maintenance</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://dsgclean.com/does-roof-cleaning-extend-roof-life</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://dsgclean.com/gutter-cleaning-dutchess-county</loc></url>
 <url><loc>https://dsgclean.com/gutter-cleaning-putnam-county</loc></url>
 <url><loc>https://dsgclean.com/gutter-cleaning-westchester-county</loc></url>
@@ -27,7 +27,7 @@
 <url><loc>https://dsgclean.com/roof-cleaning-westchester-county</loc></url>
 <url><loc>https://dsgclean.com/services</loc></url>
 <url><loc>https://dsgclean.com/veterans</loc></url>
-<url><loc>https://dsgclean.com/when-should-you-soft-wash-your-home</loc></url>
+<url><loc>https://dsgclean.com/when-should-you-soft-wash-your-home</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://dsgclean.com/window-cleaning-bronx-ny</loc></url>
 <url><loc>https://dsgclean.com/window-cleaning-dutchess-county</loc></url>
 <url><loc>https://dsgclean.com/window-cleaning-putnam-county</loc></url>
@@ -36,4 +36,7 @@
 <url><loc>https://dsgclean.com/exterior-cleaning-rockland-county</loc></url>
 <url><loc>https://dsgclean.com/exterior-cleaning-orange-county</loc></url>
 <url><loc>https://dsgclean.com/exterior-cleaning-bronx-ny</loc></url>
+<url><loc>https://dsgclean.com/hudson-valley-exterior-maintenance-checklist</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://dsgclean.com/how-often-should-you-clean-exterior-windows</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://dsgclean.com/maintenance-quote</loc></url>
 </urlset>
