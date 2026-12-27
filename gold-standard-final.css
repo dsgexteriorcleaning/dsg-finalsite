@@ -153,3 +153,39 @@ html.dsg-gold-standard .gallery-project-photo {aspect-ratio:4/3;height:auto!impo
 
 /* Keep the selected gallery category legible above the premium theme. */
 html.dsg-gold-standard .gallery-filters .filter-btn.active {background:var(--gold)!important;color:var(--navy)!important;border-color:var(--gold)!important}
+
+
+/* DSG maintenance resources: restrained, accessible motion, December 27, 2026. */
+main .dsg-resource-hero { background-image: radial-gradient(ellipse at 85% 12%, rgba(245,195,41,.085), transparent 48%); }
+main .dsg-guide > h2 { position:relative; padding-bottom:12px; }
+main .dsg-guide > h2::after { content:""; position:absolute; left:0; bottom:0; width:54px; height:3px; background:#F5C329; border-radius:3px; }
+main .dsg-resource-card { transition:box-shadow .22s ease, transform .22s ease; }
+main .dsg-resource-card img { transition:filter .25s ease; }
+main .dsg-resource-button, main .dsg-resource-secondary { transition:transform .2s ease, box-shadow .2s ease, background-color .2s ease; }
+main .dsg-resource-link { text-underline-offset:4px; }
+main .dsg-guide .dsg-guide-table { border-radius:10px; }
+main .dsg-guide figure img { border-radius:10px; }
+@media (prefers-reduced-motion:no-preference) {
+  @keyframes dsg-resource-arrive { from { opacity:.55; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes dsg-resource-accent { from { transform:scaleX(.25); } to { transform:scaleX(1); } }
+  @keyframes dsg-resource-progress { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+  main .dsg-resource-hero .dsg-resource-kicker { animation:dsg-resource-arrive .45s ease-out both; }
+  main .dsg-resource-hero h1 { animation:dsg-resource-arrive .55s ease-out both; }
+  main .dsg-resource-hero p { animation:dsg-resource-arrive .6s .06s ease-out both; }
+  main .dsg-resource-hero .dsg-resource-button { animation:dsg-resource-arrive .55s .12s ease-out both; }
+  @media (hover:hover) and (pointer:fine) {
+    main .dsg-resource-card:hover { transform:translateY(-5px); box-shadow:0 12px 28px rgba(12,41,75,.14); }
+    main .dsg-resource-card:hover img { filter:saturate(1.08); }
+    main :is(.dsg-resource-button,.dsg-resource-secondary):hover { transform:translateY(-2px); box-shadow:0 5px 14px rgba(12,41,75,.18); }
+  }
+  @supports (animation-timeline:view()) {
+    main .dsg-resource-card, main .dsg-guide > :is(figure,.dsg-guide-table,.dsg-resource-cta,.dsg-related), main > .dsg-resource-cta { animation:dsg-resource-arrive linear both; animation-timeline:view(); animation-range:entry 0% entry 65%; }
+    main .dsg-guide > h2::after { transform-origin:left center; animation:dsg-resource-accent linear both; animation-timeline:view(); animation-range:entry 0% entry 100%; }
+  }
+  @supports (animation-timeline:scroll()) {
+    main:has(.dsg-guide)::before { content:""; position:fixed; z-index:4001; top:0; left:0; width:100%; height:4px; background:#0C294B; box-shadow:0 1px 0 #F5C329; pointer-events:none; transform-origin:left center; animation:dsg-resource-progress linear both; animation-timeline:scroll(root block); }
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  main :is(.dsg-resource-hero,.dsg-resource-hero *,.dsg-resource-card,.dsg-resource-card *,.dsg-guide *, .dsg-resource-button,.dsg-resource-secondary) { animation:none!important; transition:none!important; }
+}
