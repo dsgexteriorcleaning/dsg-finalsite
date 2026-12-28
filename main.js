@@ -129,6 +129,36 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
+  // Make contractor cleaning accessible from the shared Commercial menu.
+  const commercialNavItem = Array.from(document.querySelectorAll('.nav-links > li')).find((item) => {
+    const link = item.querySelector(':scope > a');
+    return link && /(?:^|\/)commercial(?:\.html)?$/.test(link.getAttribute('href') || '');
+  });
+  if (commercialNavItem) {
+    let commercialMenu = commercialNavItem.querySelector('.dropdown-menu');
+    if (!commercialMenu) {
+      const link = commercialNavItem.querySelector(':scope > a');
+      commercialNavItem.classList.add('nav-dropdown');
+      link.classList.add('dropdown-toggle');
+      link.setAttribute('aria-haspopup', 'true');
+      link.setAttribute('aria-expanded', 'false');
+      link.innerHTML = 'Commercial <span class="dropdown-caret">▾</span>';
+      commercialMenu = document.createElement('ul');
+      commercialMenu.className = 'dropdown-menu';
+      commercialMenu.setAttribute('aria-label', 'Commercial menu');
+      commercialMenu.innerHTML = '<li><a href="/commercial.html">Commercial Services</a></li><li><a href="/commercial-quote.html">Get Commercial Quote →</a></li>';
+      commercialNavItem.appendChild(commercialMenu);
+    }
+    if (!commercialMenu.querySelector('a[href*="construction-cleaning"]')) {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = '/construction-cleaning';
+      link.textContent = 'Construction Cleaning';
+      item.appendChild(link);
+      commercialMenu.insertBefore(item, commercialMenu.children[1] || null);
+    }
+  }
+
   // Add dedicated Window Cleaning local-service pages into the Services dropdown.
   const serviceMenus = document.querySelectorAll('.nav-dropdown .dropdown-menu');
   serviceMenus.forEach((menu) => {
@@ -178,7 +208,7 @@ document.addEventListener("DOMContentLoaded", () => {
     mobileBar.setAttribute("aria-label", "Quick contact actions");
     mobileBar.innerHTML = [
       '<a class="dsg-mobile-call" href="tel:+18452089557">Call DSG</a>',
-      '<a class="dsg-mobile-quote" href="quote.html">Get Free Quote</a>'
+      pathname.includes('construction-cleaning') ? '<a class="dsg-mobile-quote" href="commercial-quote.html">Project Quote</a>' : '<a class="dsg-mobile-quote" href="quote.html">Get Free Quote</a>'
     ].join("");
     document.body.appendChild(mobileBar);
     mobileBar.querySelector(".dsg-mobile-call").addEventListener("click", () => trackLeadIntent("phone_click", "mobile_sticky"));
